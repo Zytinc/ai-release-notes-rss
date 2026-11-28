@@ -2715,6 +2715,13 @@
     "minimax_research": {
       "items": [
         {
+          "guid": "minimax_research-minimax-internal-model-reverse-engineering-evaluation",
+          "title": "MiniMax Research：重新思考软件保护的新范式",
+          "link": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+          "published": "2026-11-28T00:00:00+00:00",
+          "description": "MiniMax 中文官网研究博客中的技术文章与产品更新。"
+        },
+        {
           "guid": "minimax_research-minimax-h3-family",
           "title": "一个起点，无限创造：从 H3 到 H3 Family，1472 个模型，1.48 亿次下载",
           "link": "https://www.minimax.cn/blog/minimax-h3-family",

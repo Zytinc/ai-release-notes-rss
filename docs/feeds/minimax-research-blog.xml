@@ -5,8 +5,15 @@
     <link>https://www.minimax.cn/blog</link>
     <description>MiniMax 中文官网研究博客中的技术文章与产品更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>MiniMax Research：重新思考软件保护的新范式</title>
+      <link>https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation</link>
+      <guid isPermaLink="false">minimax_research-minimax-internal-model-reverse-engineering-evaluation</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>MiniMax 中文官网研究博客中的技术文章与产品更新。</description>
+    </item>
     <item>
       <title>一个起点，无限创造：从 H3 到 H3 Family，1472 个模型，1.48 亿次下载</title>
       <link>https://www.minimax.cn/blog/minimax-h3-family</link>
