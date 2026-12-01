@@ -5,8 +5,15 @@
     <link>https://manus.im/zh-cn/updates</link>
     <description>Manus 官方产品公告与功能更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Sep 2026 20:14:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:03:30 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Manus Max is up to 33% off</title>
+      <link>https://manus.im/app/black-friday</link>
+      <guid isPermaLink="false">manus_updates-h33ECuFo9wPZrwthGge97B</guid>
+      <pubDate>Mon, 30 Nov 2026 15:03:30 GMT</pubDate>
+      <description>Research a market, build a website, make a client deck, analyze your numbers. Whatever you work on, Max takes it on. $134/month, billed annually (was $200)</description>
+    </item>
     <item>
       <title>Manus Flex: Use Your Own API Key</title>
       <link>https://manus.im/zh-cn/updates</link>
