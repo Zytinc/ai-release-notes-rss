@@ -5,8 +5,22 @@
     <link>https://support.claude.com/en/articles/12138966-release-notes</link>
     <description>Claude Apps、Desktop、Mobile、Cowork、Connectors 等产品更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Time spent in your monthly recap</title>
+      <link>https://support.claude.com/en/articles/12138966-release-notes</link>
+      <guid isPermaLink="false">claude_apps-870801b5abdcc335a5169d2d</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see See your monthly recap .</description>
+    </item>
+    <item>
+      <title>Claude for Apple Watch</title>
+      <link>https://support.claude.com/en/articles/12138966-release-notes</link>
+      <guid isPermaLink="false">claude_apps-9e5f5fd5c021b049b45628c2</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It's off by default on Enterprise plans and isn't available in Claude for Intune or to some organizations. For requirements and setup, see Use Claude for Apple Watch .</description>
+    </item>
     <item>
       <title>Projects (beta) for Team and Enterprise plans</title>
       <link>https://support.claude.com/en/articles/12138966-release-notes</link>
@@ -552,20 +566,6 @@
       <guid isPermaLink="false">claude_apps-db009bdd0b0315c7e2c60bf0</guid>
       <pubDate>Mon, 29 Sep 2025 00:00:00 GMT</pubDate>
       <description>Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude .</description>
-    </item>
-    <item>
-      <title>Claude in Chrome updates</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes</link>
-      <guid isPermaLink="false">claude_apps-49b78dae4ce91fa2b0a41aca</guid>
-      <pubDate>Mon, 29 Sep 2025 00:00:00 GMT</pubDate>
-      <description>The remaining Max users on our waitlist were granted access to Claude in Chrome, along with the following updates: Powered by Sonnet 4.5: Claude in Chrome now defaults to Sonnet 4.5, our smartest model yet. Improved for browser tasks, you'll notice better reasoning, fewer errors, and more reliable task completion—especially for multi-step workflows. Work across multiple tabs: Claude can now juggle multiple browser tabs at once. Just drag tabs into Claude's tab group and it can see and work across all of them simultaneously—no more jumping back and forth to gather information before taking action. Smarter on the sites you use every day: Claude now understands how to navigate Slack, Google Calendar, Gmail, Google Docs, and GitHub without you having to direct every click. Ask Claude to "schedule a meeting" or "update the doc" and it knows what to do—no need to walk it through every step. We’re continuing to improve Claude’s understanding of other popular sites. Get notified when Claude needs you: Turn on notifications and Claude will ping you when it needs your permission or when a task is complete. Now you can switch to other work while Claude handles things in the background. Show Claude exactly what you mean: Upload images or take screenshots of specific screen areas to give Claude precise visual context. Much faster than describing what you're looking at.</description>
-    </item>
-    <item>
-      <title>Claude’s memory on Enterprise plans</title>
-      <link>https://support.claude.com/en/articles/12138966-release-notes</link>
-      <guid isPermaLink="false">claude_apps-a8b7e383c609d4ae96b7ee5a</guid>
-      <pubDate>Thu, 18 Sep 2025 00:00:00 GMT</pubDate>
-      <description>Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats</description>
     </item>
   </channel>
 </rss>

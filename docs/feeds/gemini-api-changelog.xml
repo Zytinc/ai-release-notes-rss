@@ -5,8 +5,15 @@
     <link>https://ai.google.dev/gemini-api/docs/changelog</link>
     <description>Gemini API 的模型、工具调用、平台与弃用更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Gemini API update — December 1, 2026</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">gemini_api-d414c39c9b61b6d0988cf06f</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Gemini 2.5 Pro deprecation and automatic routing: gemini-2.5-pro is deprecated. Effective December 1, 2026, API requests to gemini-2.5-pro automatically route to gemini-3.8-flash at Gemini 3.8 Flash rates. Update your model string to gemini-3.8-flash and review the Gemini 3.8 Flash migration guide for breaking API changes. Gemini 2.5 Flash deprecation and automatic routing: gemini-2.5-flash is deprecated. Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite at Gemini 3.5 Flash-Lite rates. Update your model string to gemini-3.5-flash-lite and review the Gemini 3.5 Flash-Lite migration guide for breaking API changes. gemini-2.5-flash-lite is not deprecated and remains available through the API. Gemini 4 Carbon and Gemini 4 Argon standard pricing: The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corresponding Batch, Flex, and Priority rates. See Gemini 4 Carbon pricing and Gemini 4 Argon pric</description>
+    </item>
     <item>
       <title>Gemini API update — November 19, 2026</title>
       <link>https://ai.google.dev/gemini-api/docs/changelog</link>
@@ -559,13 +566,6 @@
       <guid isPermaLink="false">gemini_api-d1afce9c980474bbd0f0b74d</guid>
       <pubDate>Thu, 20 Nov 2025 00:00:00 GMT</pubDate>
       <description>Released Gemini 3 Pro Image Preview, gemini-3-pro-image-preview, the next iteration to the Nano Banana model. Read the Image generation page for more details.</description>
-    </item>
-    <item>
-      <title>Gemini API update — November 18, 2025</title>
-      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
-      <guid isPermaLink="false">gemini_api-0d056e21d3fbb011986b9c89</guid>
-      <pubDate>Tue, 18 Nov 2025 00:00:00 GMT</pubDate>
-      <description>Launched the first Gemini 3 series model, gemini-3-pro-preview, our state-of-the-art reasoning and multimodal understanding model with powerful agentic and coding capabilities. In addition to improvements in intelligence and performance, Gemini 3 Pro Preview introduces new behavior around: Media resolution Thought signatures Thinking levels Read the Gemini 3 Developer Guide for migration, new features, and specs.</description>
     </item>
   </channel>
 </rss>

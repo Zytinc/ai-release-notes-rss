@@ -3,6 +3,20 @@
     "claude_apps": {
       "items": [
         {
+          "guid": "claude_apps-870801b5abdcc335a5169d2d",
+          "title": "Time spent in your monthly recap",
+          "link": "https://support.claude.com/en/articles/12138966-release-notes",
+          "published": "2026-12-01T00:00:00+00:00",
+          "description": "The monthly recap on the Reflect page in Settings now shows an estimate of your time with Claude, for days starting from November 22, 2026. For more information, see See your monthly recap ."
+        },
+        {
+          "guid": "claude_apps-9e5f5fd5c021b049b45628c2",
+          "title": "Claude for Apple Watch",
+          "link": "https://support.claude.com/en/articles/12138966-release-notes",
+          "published": "2026-12-01T00:00:00+00:00",
+          "description": "You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise). It's off by default on Enterprise plans and isn't available in Claude for Intune or to some organizations. For requirements and setup, see Use Claude for Apple Watch ."
+        },
+        {
           "guid": "claude_apps-591cff38da0649a851831376",
           "title": "Projects (beta) for Team and Enterprise plans",
           "link": "https://support.claude.com/en/articles/12138966-release-notes",
@@ -547,25 +561,18 @@
           "link": "https://support.claude.com/en/articles/12138966-release-notes",
           "published": "2025-09-29T00:00:00+00:00",
           "description": "Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude ."
-        },
-        {
-          "guid": "claude_apps-49b78dae4ce91fa2b0a41aca",
-          "title": "Claude in Chrome updates",
-          "link": "https://support.claude.com/en/articles/12138966-release-notes",
-          "published": "2025-09-29T00:00:00+00:00",
-          "description": "The remaining Max users on our waitlist were granted access to Claude in Chrome, along with the following updates: Powered by Sonnet 4.5: Claude in Chrome now defaults to Sonnet 4.5, our smartest model yet. Improved for browser tasks, you'll notice better reasoning, fewer errors, and more reliable task completion—especially for multi-step workflows. Work across multiple tabs: Claude can now juggle multiple browser tabs at once. Just drag tabs into Claude's tab group and it can see and work across all of them simultaneously—no more jumping back and forth to gather information before taking action. Smarter on the sites you use every day: Claude now understands how to navigate Slack, Google Calendar, Gmail, Google Docs, and GitHub without you having to direct every click. Ask Claude to \"schedule a meeting\" or \"update the doc\" and it knows what to do—no need to walk it through every step. We’re continuing to improve Claude’s understanding of other popular sites. Get notified when Claude needs you: Turn on notifications and Claude will ping you when it needs your permission or when a task is complete. Now you can switch to other work while Claude handles things in the background. Show Claude exactly what you mean: Upload images or take screenshots of specific screen areas to give Claude precise visual context. Much faster than describing what you're looking at."
-        },
-        {
-          "guid": "claude_apps-a8b7e383c609d4ae96b7ee5a",
-          "title": "Claude’s memory on Enterprise plans",
-          "link": "https://support.claude.com/en/articles/12138966-release-notes",
-          "published": "2025-09-18T00:00:00+00:00",
-          "description": "Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats"
         }
       ]
     },
     "gemini_api": {
       "items": [
+        {
+          "guid": "gemini_api-d414c39c9b61b6d0988cf06f",
+          "title": "Gemini API update — December 1, 2026",
+          "link": "https://ai.google.dev/gemini-api/docs/changelog",
+          "published": "2026-12-01T00:00:00+00:00",
+          "description": "Gemini 2.5 Pro deprecation and automatic routing: gemini-2.5-pro is deprecated. Effective December 1, 2026, API requests to gemini-2.5-pro automatically route to gemini-3.8-flash at Gemini 3.8 Flash rates. Update your model string to gemini-3.8-flash and review the Gemini 3.8 Flash migration guide for breaking API changes. Gemini 2.5 Flash deprecation and automatic routing: gemini-2.5-flash is deprecated. Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite at Gemini 3.5 Flash-Lite rates. Update your model string to gemini-3.5-flash-lite and review the Gemini 3.5 Flash-Lite migration guide for breaking API changes. gemini-2.5-flash-lite is not deprecated and remains available through the API. Gemini 4 Carbon and Gemini 4 Argon standard pricing: The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corresponding Batch, Flex, and Priority rates. See Gemini 4 Carbon pricing and Gemini 4 Argon pric"
+        },
         {
           "guid": "gemini_api-0685cb5dc45d0d70c92e0fe6",
           "title": "Gemini API update — November 19, 2026",
@@ -1118,13 +1125,6 @@
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2025-11-20T00:00:00+00:00",
           "description": "Released Gemini 3 Pro Image Preview, gemini-3-pro-image-preview, the next iteration to the Nano Banana model. Read the Image generation page for more details."
-        },
-        {
-          "guid": "gemini_api-0d056e21d3fbb011986b9c89",
-          "title": "Gemini API update — November 18, 2025",
-          "link": "https://ai.google.dev/gemini-api/docs/changelog",
-          "published": "2025-11-18T00:00:00+00:00",
-          "description": "Launched the first Gemini 3 series model, gemini-3-pro-preview, our state-of-the-art reasoning and multimodal understanding model with powerful agentic and coding capabilities. In addition to improvements in intelligence and performance, Gemini 3 Pro Preview introduces new behavior around: Media resolution Thought signatures Thinking levels Read the Gemini 3 Developer Guide for migration, new features, and specs."
         }
       ]
     },
@@ -3041,6 +3041,13 @@
           "description": "实现了中国团队在人形成人组别上的首次夺冠"
         },
         {
+          "guid": "bytedance_seed-1796107110795",
+          "title": "字节跳动 Seed 助力清华获机器人足球世界杯冠军",
+          "link": "https://seed.bytedance.com/zh/blog/bytedance-seed-helps-tsinghua-win-robocup-championship",
+          "published": "2025-07-31T16:00:00+00:00",
+          "description": "实现了中国团队在人形成人组别上的首次夺冠"
+        },
+        {
           "guid": "bytedance_seed-1788419759074",
           "title": "Seed Research￨每秒推理速度 2146 Tokens，扩散语言模型 Seed Diffusion Preview 发布",
           "link": "https://seed.bytedance.com/zh/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed",
@@ -3056,6 +3063,13 @@
         },
         {
           "guid": "bytedance_seed-298",
+          "title": "字节跳动 Seed Prover 取得 IMO 2025 银牌分数",
+          "link": "https://seed.bytedance.com/zh/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025",
+          "published": "2025-07-22T16:00:00+00:00",
+          "description": "形式化验证+测算时算力拓展，提升数学思考深度"
+        },
+        {
+          "guid": "bytedance_seed-1796107092688",
           "title": "字节跳动 Seed Prover 取得 IMO 2025 银牌分数",
           "link": "https://seed.bytedance.com/zh/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025",
           "published": "2025-07-22T16:00:00+00:00",
@@ -3083,6 +3097,13 @@
           "description": "3 篇论文获评 Spotlight 论文"
         },
         {
+          "guid": "bytedance_seed-1796107075135",
+          "title": "25 篇成果入选，字节跳动 Seed 与你共赴 ICML 2025",
+          "link": "https://seed.bytedance.com/zh/blog/meet-seed-at-icml-2025-25-papers-accepted",
+          "published": "2025-07-13T16:00:00+00:00",
+          "description": "3 篇论文获评 Spotlight 论文"
+        },
+        {
           "guid": "bytedance_seed-1788493128340",
           "title": "Seed-1.6-Embedding：基于 Seed1.6-Flash 构建的多模态向量化模型",
           "link": "https://seed.bytedance.com/zh/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched",
@@ -3104,6 +3125,13 @@
           "description": "AI for Science + 高通量实验，攻关动力电池关键问题"
         },
         {
+          "guid": "bytedance_seed-1796107049212",
+          "title": "字节跳动 Seed 与比亚迪锂电池深化合作：将成立 AI 联合实验室加速电池研发",
+          "link": "https://seed.bytedance.com/zh/blog/bytedance-seed-and-byd-lithium-battery-partner-to-launch-ai-lab-for-battery-r-d",
+          "published": "2025-06-17T16:00:00+00:00",
+          "description": "AI for Science + 高通量实验，攻关动力电池关键问题"
+        },
+        {
           "guid": "bytedance_seed-1763521443927",
           "title": "Seedance 1.0 视频生成模型技术报告公开",
           "link": "https://seed.bytedance.com/zh/blog/tech-report-of-seedance-1-0-is-now-publicly-available",
@@ -3112,6 +3140,13 @@
         },
         {
           "guid": "bytedance_seed-260",
+          "title": "12 篇成果入选，2 场 Talk，字节跳动 Seed 邀你相聚 CVPR 2025",
+          "link": "https://seed.bytedance.com/zh/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks",
+          "published": "2025-06-09T16:00:00+00:00",
+          "description": "4 篇论文获评 Highlight 论文"
+        },
+        {
+          "guid": "bytedance_seed-1796107034409",
           "title": "12 篇成果入选，2 场 Talk，字节跳动 Seed 邀你相聚 CVPR 2025",
           "link": "https://seed.bytedance.com/zh/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks",
           "published": "2025-06-09T16:00:00+00:00",
