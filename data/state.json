@@ -567,11 +567,18 @@
     "gemini_api": {
       "items": [
         {
+          "guid": "gemini_api-5678c8de29f61ab2c5158cae",
+          "title": "Gemini API update — December 2, 2026",
+          "link": "https://ai.google.dev/gemini-api/docs/changelog",
+          "published": "2026-12-02T00:00:00+00:00",
+          "description": "Gemini 4 Live (gemini-4-live): Released Gemini 4 Live (gemini-4-live) on the Gemini Live API. It unifies fast default dialogue and deeper background reasoning on one endpoint. Omit thinking_level (or set MINIMAL) for over 3x faster Time to First Audio than Gemini 3.8 Live. Set thinking_level to LOW, MEDIUM, or HIGH for multi-step reasoning and asynchronous tool use. New capabilities include the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects (designed voices are not supported), Proactive Video, mid-session instruction and tool updates via send_context_update, and upgraded telephony VAD. Token pricing matches Gemini 3.8 Live, with higher paid-tier rate limits. See Live API capabilities and Thinking in the Live API. Gemini 4 Live Translate (gemini-4-live-translate): Released Gemini 4 Live Translate (gemini-4-live-translate) on the Gemini Live API for real-time speech-to-speech translation across more than 70 languages (4,900+ language pairs). Initial wait time drops roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. This release improves accuracy and everyday phrasing across complex language pairs, imp"
+        },
+        {
           "guid": "gemini_api-d414c39c9b61b6d0988cf06f",
           "title": "Gemini API update — December 1, 2026",
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2026-12-01T00:00:00+00:00",
-          "description": "Gemini 2.5 Pro deprecation and automatic routing: gemini-2.5-pro is deprecated. Effective December 1, 2026, API requests to gemini-2.5-pro automatically route to gemini-3.8-flash at Gemini 3.8 Flash rates. Update your model string to gemini-3.8-flash and review the Gemini 3.8 Flash migration guide for breaking API changes. Gemini 2.5 Flash deprecation and automatic routing: gemini-2.5-flash is deprecated. Effective December 1, 2026, API requests to gemini-2.5-flash automatically route to gemini-3.5-flash-lite at Gemini 3.5 Flash-Lite rates. Update your model string to gemini-3.5-flash-lite and review the Gemini 3.5 Flash-Lite migration guide for breaking API changes. gemini-2.5-flash-lite is not deprecated and remains available through the API. Gemini 4 Carbon and Gemini 4 Argon standard pricing: The introductory pricing period for Gemini 4 Carbon (gemini-4-carbon) and Gemini 4 Argon (gemini-4-argon) ended on November 30, 2026. Standard paid-tier rates are now $4.00 per 1M input tokens, $20.00 per 1M output tokens (including thinking tokens), and $0.20 per 1M cached input tokens, with corresponding Batch, Flex, and Priority rates. See Gemini 4 Carbon pricing and Gemini 4 Argon pric"
+          "description": "Gemini 4 Argon deprecation: gemini-4-argon is deprecated. Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio. All API requests to gemini-4-argon will automatically route to gemini-4-carbon at Gemini 4 Carbon rates. Both models share the same API schema and rate limits, so existing integrations keep working. Standard, Batch, Flex, and Priority rates also match ($4.00 per 1M input tokens and $20.00 per 1M output tokens on Standard). gemini-4-carbon can spend more thinking tokens on complex tasks, which can raise your output token spend and latency per request. Review your thinking_level, max_output_tokens, and client timeouts before December 15, 2026. See the Gemini 4 Carbon migration guide. For faster responses and lower per-turn token spend, see the Gemini 4 Neon migration guide (gemini-4-neon). Gemini 2.5 Pro deprecation and automatic routing: gemini-2.5-pro is deprecated. Effective December 1, 2026, API requests to gemini-2.5-pro automatically route to gemini-3.8-flash at Gemini 3.8 Flash rates. Update your model string to gemini-3.8-flash and review the Gemini 3.8 Flash migration guide for breaking API changes. Gemini 2.5 Flash "
         },
         {
           "guid": "gemini_api-0685cb5dc45d0d70c92e0fe6",
@@ -1118,13 +1125,6 @@
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2025-12-03T00:00:00+00:00",
           "description": "Deprecation announcement: The text-embedding-004 model will be shut down January 14, 2026."
-        },
-        {
-          "guid": "gemini_api-d1afce9c980474bbd0f0b74d",
-          "title": "Gemini API update — November 20, 2025",
-          "link": "https://ai.google.dev/gemini-api/docs/changelog",
-          "published": "2025-11-20T00:00:00+00:00",
-          "description": "Released Gemini 3 Pro Image Preview, gemini-3-pro-image-preview, the next iteration to the Nano Banana model. Read the Image generation page for more details."
         }
       ]
     },
@@ -3377,6 +3377,27 @@
     },
     "kling_blog": {
       "items": [
+        {
+          "guid": "kling_blog-hailuo-alternative",
+          "title": "6 Hailuo AI Alternatives for Your Next Video Project",
+          "link": "https://kling.ai/blog/hailuo-alternative",
+          "published": "2026-12-02T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-runway-alternatives",
+          "title": "Which Runway Alternatives Are Worth Trying for Your Next Video?",
+          "link": "https://kling.ai/blog/runway-alternatives",
+          "published": "2026-12-02T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-kling-ai-integrates-dolby-vision-for-ai-video-creation",
+          "title": "Kling AI Integrates Dolby Vision for AI Video Creation",
+          "link": "https://kling.ai/blog/kling-ai-integrates-dolby-vision-for-ai-video-creation",
+          "published": "2026-12-02T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
         {
           "guid": "kling_blog-ai-upscaling",
           "title": "AI Upscaling: How It Works and When to Use It",
