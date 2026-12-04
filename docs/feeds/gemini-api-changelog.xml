@@ -5,8 +5,15 @@
     <link>https://ai.google.dev/gemini-api/docs/changelog</link>
     <description>Gemini API 的模型、工具调用、平台与弃用更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Gemini API update — December 3, 2026</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">gemini_api-5eefed6fd6021fa98c353f59</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Mid-conversation system instructions (Public Preview): The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide.</description>
+    </item>
     <item>
       <title>Gemini API update — December 2, 2026</title>
       <link>https://ai.google.dev/gemini-api/docs/changelog</link>
@@ -559,13 +566,6 @@
       <guid isPermaLink="false">gemini_api-9467ef4f4a5388bc9ac0043d</guid>
       <pubDate>Thu, 04 Dec 2025 00:00:00 GMT</pubDate>
       <description>Deprecation announcement: The gemini-2.5-flash-image-preview model will be shut down January 15, 2026.</description>
-    </item>
-    <item>
-      <title>Gemini API update — December 3, 2025</title>
-      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
-      <guid isPermaLink="false">gemini_api-ca2f9f4062972d1a1cb829f8</guid>
-      <pubDate>Wed, 03 Dec 2025 00:00:00 GMT</pubDate>
-      <description>Deprecation announcement: The text-embedding-004 model will be shut down January 14, 2026.</description>
     </item>
   </channel>
 </rss>

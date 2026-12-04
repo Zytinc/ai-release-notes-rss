@@ -567,6 +567,13 @@
     "gemini_api": {
       "items": [
         {
+          "guid": "gemini_api-5eefed6fd6021fa98c353f59",
+          "title": "Gemini API update — December 3, 2026",
+          "link": "https://ai.google.dev/gemini-api/docs/changelog",
+          "published": "2026-12-03T00:00:00+00:00",
+          "description": "Mid-conversation system instructions (Public Preview): The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models (gemini-4-carbon, gemini-4-neon, and gemini-4-hydrogen) in the Interactions API. See the Mid-conversation system instructions guide."
+        },
+        {
           "guid": "gemini_api-5678c8de29f61ab2c5158cae",
           "title": "Gemini API update — December 2, 2026",
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
@@ -1118,13 +1125,6 @@
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2025-12-04T00:00:00+00:00",
           "description": "Deprecation announcement: The gemini-2.5-flash-image-preview model will be shut down January 15, 2026."
-        },
-        {
-          "guid": "gemini_api-ca2f9f4062972d1a1cb829f8",
-          "title": "Gemini API update — December 3, 2025",
-          "link": "https://ai.google.dev/gemini-api/docs/changelog",
-          "published": "2025-12-03T00:00:00+00:00",
-          "description": "Deprecation announcement: The text-embedding-004 model will be shut down January 14, 2026."
         }
       ]
     },
@@ -2722,6 +2722,13 @@
     "minimax_research": {
       "items": [
         {
+          "guid": "minimax_research-m4",
+          "title": "MiniMax M4: 算力约束下的智能前沿",
+          "link": "https://www.minimax.cn/blog/m4",
+          "published": "2026-12-04T00:00:00+00:00",
+          "description": "MiniMax 中文官网研究博客中的技术文章与产品更新。"
+        },
+        {
           "guid": "minimax_research-minimax-internal-model-reverse-engineering-evaluation",
           "title": "MiniMax Research：重新思考软件保护的新范式",
           "link": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
@@ -3377,6 +3384,48 @@
     },
     "kling_blog": {
       "items": [
+        {
+          "guid": "kling_blog-cowboy-shot",
+          "title": "What Is a Cowboy Shot? Film Examples and How to Create One",
+          "link": "https://kling.ai/blog/cowboy-shot",
+          "published": "2026-12-03T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-medium-shot",
+          "title": "What Is a Medium Shot and How to Create One with AI",
+          "link": "https://kling.ai/blog/medium-shot",
+          "published": "2026-12-03T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-ai-image-prompts",
+          "title": "10 AI Image Prompts You Can Copy and Customize for Real Projects",
+          "link": "https://kling.ai/blog/ai-image-prompts",
+          "published": "2026-12-03T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-three-act-structure",
+          "title": "Three-Act Structure Explained: From Story Outline to Short Film",
+          "link": "https://kling.ai/blog/three-act-structure",
+          "published": "2026-12-03T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-jewelry-photography",
+          "title": "Jewelry Photography: How to Take Better Photos and Enhance Them With AI",
+          "link": "https://kling.ai/blog/jewelry-photography",
+          "published": "2026-12-03T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-how-to-convert-photo-to-drawing",
+          "title": "How to Convert a Photo to a Drawing? Step-by-Step Guide",
+          "link": "https://kling.ai/blog/how-to-convert-photo-to-drawing",
+          "published": "2026-12-03T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
         {
           "guid": "kling_blog-hailuo-alternative",
           "title": "6 Hailuo AI Alternatives for Your Next Video Project",

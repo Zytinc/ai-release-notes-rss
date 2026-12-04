@@ -5,8 +5,15 @@
     <link>https://www.minimax.cn/blog</link>
     <description>MiniMax 中文官网研究博客中的技术文章与产品更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>MiniMax M4: 算力约束下的智能前沿</title>
+      <link>https://www.minimax.cn/blog/m4</link>
+      <guid isPermaLink="false">minimax_research-m4</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MiniMax 中文官网研究博客中的技术文章与产品更新。</description>
+    </item>
     <item>
       <title>MiniMax Research：重新思考软件保护的新范式</title>
       <link>https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation</link>
