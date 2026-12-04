@@ -5,8 +5,15 @@
     <link>https://ai.google.dev/gemini-api/docs/changelog</link>
     <description>Gemini API 的模型、工具调用、平台与弃用更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Gemini API update — December 4, 2026</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">gemini_api-41badafee35265e335ec1615</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching. See Implicit caching and Zero data retention for details.</description>
+    </item>
     <item>
       <title>Gemini API update — December 3, 2026</title>
       <link>https://ai.google.dev/gemini-api/docs/changelog</link>
@@ -559,13 +566,6 @@
       <guid isPermaLink="false">gemini_api-39f774b66f2ce670ffb6b354</guid>
       <pubDate>Fri, 05 Dec 2025 00:00:00 GMT</pubDate>
       <description>Gemini 3 billing for Grounding with Google Search will begin on January 5, 2026.</description>
-    </item>
-    <item>
-      <title>Gemini API update — December 4, 2025</title>
-      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
-      <guid isPermaLink="false">gemini_api-9467ef4f4a5388bc9ac0043d</guid>
-      <pubDate>Thu, 04 Dec 2025 00:00:00 GMT</pubDate>
-      <description>Deprecation announcement: The gemini-2.5-flash-image-preview model will be shut down January 15, 2026.</description>
     </item>
   </channel>
 </rss>

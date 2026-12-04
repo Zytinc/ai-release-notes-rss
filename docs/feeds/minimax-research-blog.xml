@@ -15,6 +15,13 @@
       <description>MiniMax 中文官网研究博客中的技术文章与产品更新。</description>
     </item>
     <item>
+      <title>Forge V2.0：支撑MiniMax M4的万卡Agent RL系统与算法</title>
+      <link>https://www.minimax.cn/blog/forge-v2</link>
+      <guid isPermaLink="false">minimax_research-forge-v2</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MiniMax 中文官网研究博客中的技术文章与产品更新。</description>
+    </item>
+    <item>
       <title>MiniMax Research：重新思考软件保护的新范式</title>
       <link>https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation</link>
       <guid isPermaLink="false">minimax_research-minimax-internal-model-reverse-engineering-evaluation</guid>

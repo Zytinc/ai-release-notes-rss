@@ -567,6 +567,13 @@
     "gemini_api": {
       "items": [
         {
+          "guid": "gemini_api-41badafee35265e335ec1615",
+          "title": "Gemini API update — December 4, 2026",
+          "link": "https://ai.google.dev/gemini-api/docs/changelog",
+          "published": "2026-12-04T00:00:00+00:00",
+          "description": "Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching. See Implicit caching and Zero data retention for details."
+        },
+        {
           "guid": "gemini_api-5eefed6fd6021fa98c353f59",
           "title": "Gemini API update — December 3, 2026",
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
@@ -1118,13 +1125,6 @@
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2025-12-05T00:00:00+00:00",
           "description": "Gemini 3 billing for Grounding with Google Search will begin on January 5, 2026."
-        },
-        {
-          "guid": "gemini_api-9467ef4f4a5388bc9ac0043d",
-          "title": "Gemini API update — December 4, 2025",
-          "link": "https://ai.google.dev/gemini-api/docs/changelog",
-          "published": "2025-12-04T00:00:00+00:00",
-          "description": "Deprecation announcement: The gemini-2.5-flash-image-preview model will be shut down January 15, 2026."
         }
       ]
     },
@@ -2729,6 +2729,13 @@
           "description": "MiniMax 中文官网研究博客中的技术文章与产品更新。"
         },
         {
+          "guid": "minimax_research-forge-v2",
+          "title": "Forge V2.0：支撑MiniMax M4的万卡Agent RL系统与算法",
+          "link": "https://www.minimax.cn/blog/forge-v2",
+          "published": "2026-12-04T00:00:00+00:00",
+          "description": "MiniMax 中文官网研究博客中的技术文章与产品更新。"
+        },
+        {
           "guid": "minimax_research-minimax-internal-model-reverse-engineering-evaluation",
           "title": "MiniMax Research：重新思考软件保护的新范式",
           "link": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
@@ -3384,6 +3391,27 @@
     },
     "kling_blog": {
       "items": [
+        {
+          "guid": "kling_blog-pixverse-alternative",
+          "title": "5 Best PixVerse Alternatives for AI Video Creation",
+          "link": "https://kling.ai/blog/pixverse-alternative",
+          "published": "2026-12-04T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-ai-image-generation-news",
+          "title": "AI Image Generation News: Industry Updates",
+          "link": "https://kling.ai/blog/ai-image-generation-news",
+          "published": "2026-12-04T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-product-advertising",
+          "title": "What Is Product Advertising? Types, Examples, Tips, and How to Create Ads",
+          "link": "https://kling.ai/blog/product-advertising",
+          "published": "2026-12-04T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
         {
           "guid": "kling_blog-cowboy-shot",
           "title": "What Is a Cowboy Shot? Film Examples and How to Create One",
