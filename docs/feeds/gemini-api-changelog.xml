@@ -5,8 +5,15 @@
     <link>https://ai.google.dev/gemini-api/docs/changelog</link>
     <description>Gemini API 的模型、工具调用、平台与弃用更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Gemini API update — December 8, 2026</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">gemini_api-badbc5e42617196dc7f473ee</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA): Released Gemini Nano Banana 3 (gemini-nano-banana-3) on the paid tier (no Free tier) for image generation and editing with the Interactions API and generateContent. Key additions include: Native alpha transparency: Generate and edit transparent RGBA PNGs. Layer decomposition: Split an image into 3 to 6 full-canvas raster PNG layers in one call. Object segmentation: Extract single or multiple objects onto transparent PNGs, with optional visual markup. Promptable dense visual perception: Generate pixel-aligned maps for dense instance segmentation, metric depth, and 3D surface normals. Direct upsampling: Upscale existing images to 2K, 4K, or 8K while preserving composition. Layered SVG generation: Generate self-contained, editable image/svg+xml files (with &lt;text&gt; and &lt;g&gt; groups) alongside a flattened PNG preview. Hard mask-based editing: Constrain edits to white regions of a binary PNG mask while keeping unmasked pixels unchanged. Up to 8K output and configurable thinking: Generate 1K (default), 2K, 4K, or 8K images with Google Web and Image Search grounding and thinking levels (minimal, default medium, and high). S</description>
+    </item>
     <item>
       <title>Gemini API update — December 4, 2026</title>
       <link>https://ai.google.dev/gemini-api/docs/changelog</link>
@@ -559,13 +566,6 @@
       <guid isPermaLink="false">gemini_api-f7ff561fc4d9234a6e06b22b</guid>
       <pubDate>Tue, 09 Dec 2025 00:00:00 GMT</pubDate>
       <description>The following Gemini Live API models are now shut down: - gemini-2.0-flash-live-001 - gemini-live-2.5-flash-preview</description>
-    </item>
-    <item>
-      <title>Gemini API update — December 5, 2025</title>
-      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
-      <guid isPermaLink="false">gemini_api-39f774b66f2ce670ffb6b354</guid>
-      <pubDate>Fri, 05 Dec 2025 00:00:00 GMT</pubDate>
-      <description>Gemini 3 billing for Grounding with Google Search will begin on January 5, 2026.</description>
     </item>
   </channel>
 </rss>

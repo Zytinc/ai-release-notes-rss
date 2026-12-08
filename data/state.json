@@ -567,6 +567,13 @@
     "gemini_api": {
       "items": [
         {
+          "guid": "gemini_api-badbc5e42617196dc7f473ee",
+          "title": "Gemini API update — December 8, 2026",
+          "link": "https://ai.google.dev/gemini-api/docs/changelog",
+          "published": "2026-12-08T00:00:00+00:00",
+          "description": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA): Released Gemini Nano Banana 3 (gemini-nano-banana-3) on the paid tier (no Free tier) for image generation and editing with the Interactions API and generateContent. Key additions include: Native alpha transparency: Generate and edit transparent RGBA PNGs. Layer decomposition: Split an image into 3 to 6 full-canvas raster PNG layers in one call. Object segmentation: Extract single or multiple objects onto transparent PNGs, with optional visual markup. Promptable dense visual perception: Generate pixel-aligned maps for dense instance segmentation, metric depth, and 3D surface normals. Direct upsampling: Upscale existing images to 2K, 4K, or 8K while preserving composition. Layered SVG generation: Generate self-contained, editable image/svg+xml files (with <text> and <g> groups) alongside a flattened PNG preview. Hard mask-based editing: Constrain edits to white regions of a binary PNG mask while keeping unmasked pixels unchanged. Up to 8K output and configurable thinking: Generate 1K (default), 2K, 4K, or 8K images with Google Web and Image Search grounding and thinking levels (minimal, default medium, and high). S"
+        },
+        {
           "guid": "gemini_api-41badafee35265e335ec1615",
           "title": "Gemini API update — December 4, 2026",
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
@@ -1118,13 +1125,6 @@
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2025-12-09T00:00:00+00:00",
           "description": "The following Gemini Live API models are now shut down: - gemini-2.0-flash-live-001 - gemini-live-2.5-flash-preview"
-        },
-        {
-          "guid": "gemini_api-39f774b66f2ce670ffb6b354",
-          "title": "Gemini API update — December 5, 2025",
-          "link": "https://ai.google.dev/gemini-api/docs/changelog",
-          "published": "2025-12-05T00:00:00+00:00",
-          "description": "Gemini 3 billing for Grounding with Google Search will begin on January 5, 2026."
         }
       ]
     },
@@ -2728,6 +2728,13 @@
     },
     "minimax_research": {
       "items": [
+        {
+          "guid": "minimax_research-mflashkv-open",
+          "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%",
+          "link": "https://www.minimax.cn/blog/mflashkv-open",
+          "published": "2026-12-07T00:00:00+00:00",
+          "description": "MiniMax 中文官网研究博客中的技术文章与产品更新。"
+        },
         {
           "guid": "minimax_research-finance-last-exam",
           "title": "MiniMax Research: Finance Last Exam —— 当金融 AI 面对真实的 MD 终审",
