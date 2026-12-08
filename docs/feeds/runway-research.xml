@@ -5,14 +5,28 @@
     <link>https://runway.com/research</link>
     <description>Runway Research 官方 Publications 列表中的论文与研究发布。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 11 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Real-Time, Interactive Video Generation</title>
+      <link>https://dl.acm.org/doi/full/10.1145/3829334.3849472</link>
+      <guid isPermaLink="false">runway_research-3829334.3849472</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Today’s video models work in stages: you prompt, you wait, you receive a finished clip. We believe instant generation is where video models are headed. Here we present our research on real-time video generation, which optimises time-to-first-frame and streams video as it is generated.</description>
+    </item>
     <item>
       <title>Praxis-1: From Video Pretraining to Robot Control</title>
       <link>https://runway.com/research/praxis-1-video-pretraining-to-robot-control</link>
       <guid isPermaLink="false">runway_research-praxis-1-video-pretraining-to-robot-control</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
       <description>With Praxis-1, we turn a 27B-parameter video foundation model into an open weight world model that predicts the future in short chunks. A small action expert reads the video model’s internal state as it imagines what comes next. Each time the robot acts, Praxis-1 predicts both what the scene will look like and the motion that will get it there. Praxis-1 fine-tuned on DROID is the top world action model and the top open-source robot foundation model on the RoboLab-120 leaderboard. On a real…</description>
+    </item>
+    <item>
+      <title>Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation</title>
+      <link>https://arxiv.org/abs/2611.05642</link>
+      <guid isPermaLink="false">runway_research-2611.05642</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Conversational video characters must generate video as fast as it plays, for one user at a time: at 24 fps, a sustained 166.7 ms per four-frame chunk at batch size one, with only a few chunks of buffering. We describe the system behind Runway Characters, which serves a ≈57B-parameter autoregressive video diffusion transformer (four denoising passes per chunk) at 704×1088 and 24 fps on four H100 GPUs with a voice agent in the loop.</description>
     </item>
     <item>
       <title>GWM Worlds 2</title>

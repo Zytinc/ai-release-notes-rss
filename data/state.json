@@ -1597,6 +1597,13 @@
     "manus_updates": {
       "items": [
         {
+          "guid": "manus_updates-MsitRAtuWT9LDvL9gx45V6",
+          "title": "Manus ranked #1 for slides, beating Claude and Gamma",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-07T08:05:00.835000+00:00",
+          "description": "Design Arena voters liked Manus best for classroom lessons, business presentations, social media slides, and everyday talks."
+        },
+        {
           "guid": "manus_updates-h33ECuFo9wPZrwthGge97B",
           "title": "Manus Max is up to 33% off",
           "link": "https://manus.im/app/black-friday",
@@ -1747,6 +1754,13 @@
     },
     "manus_blog": {
       "items": [
+        {
+          "guid": "manus_blog-manus-design-arena-slides",
+          "title": "Manus 2.0 位列 DesignArena 幻灯片排行榜第一",
+          "link": "https://manus.im/zh-cn/blog/manus-design-arena-slides",
+          "published": "2026-12-07T00:00:00+00:00",
+          "description": "Manus 官方博客文章（产品）。"
+        },
         {
           "guid": "manus_blog-how-make-a-multiplayer-game",
           "title": "如何在 Manus 中制作多人游戏(无需编码)",
@@ -2299,13 +2313,6 @@
           "link": "https://manus.im/zh-cn/blog/veo3-video-review",
           "published": "2026-03-06T00:00:00+00:00",
           "description": "Manus 官方博客文章（其他）。"
-        },
-        {
-          "guid": "manus_blog-email-agent-tutorial",
-          "title": "# 在 30 分钟内构建您的 AI 邮件支持 Agent",
-          "link": "https://manus.im/zh-cn/blog/email-agent-tutorial",
-          "published": "2026-02-23T00:00:00+00:00",
-          "description": "Manus 官方博客文章（资源）。"
         }
       ]
     },
@@ -3694,11 +3701,25 @@
     "runway_research": {
       "items": [
         {
+          "guid": "runway_research-3829334.3849472",
+          "title": "Real-Time, Interactive Video Generation",
+          "link": "https://dl.acm.org/doi/full/10.1145/3829334.3849472",
+          "published": "2026-11-30T00:00:00+00:00",
+          "description": "Today’s video models work in stages: you prompt, you wait, you receive a finished clip. We believe instant generation is where video models are headed. Here we present our research on real-time video generation, which optimises time-to-first-frame and streams video as it is generated."
+        },
+        {
           "guid": "runway_research-praxis-1-video-pretraining-to-robot-control",
           "title": "Praxis-1: From Video Pretraining to Robot Control",
           "link": "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
           "published": "2026-11-11T00:00:00+00:00",
           "description": "With Praxis-1, we turn a 27B-parameter video foundation model into an open weight world model that predicts the future in short chunks. A small action expert reads the video model’s internal state as it imagines what comes next. Each time the robot acts, Praxis-1 predicts both what the scene will look like and the motion that will get it there. Praxis-1 fine-tuned on DROID is the top world action model and the top open-source robot foundation model on the RoboLab-120 leaderboard. On a real…"
+        },
+        {
+          "guid": "runway_research-2611.05642",
+          "title": "Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation",
+          "link": "https://arxiv.org/abs/2611.05642",
+          "published": "2026-11-03T00:00:00+00:00",
+          "description": "Conversational video characters must generate video as fast as it plays, for one user at a time: at 24 fps, a sustained 166.7 ms per four-frame chunk at batch size one, with only a few chunks of buffering. We describe the system behind Runway Characters, which serves a ≈57B-parameter autoregressive video diffusion transformer (four denoising passes per chunk) at 704×1088 and 24 fps on four H100 GPUs with a voice agent in the loop."
         },
         {
           "guid": "runway_research-introducing-gwm-worlds-2",

@@ -5,8 +5,15 @@
     <link>https://manus.im/zh-cn/blog</link>
     <description>Manus 官方博客文章，包括产品发布、客户案例与其他文章。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Manus 2.0 位列 DesignArena 幻灯片排行榜第一</title>
+      <link>https://manus.im/zh-cn/blog/manus-design-arena-slides</link>
+      <guid isPermaLink="false">manus_blog-manus-design-arena-slides</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Manus 官方博客文章（产品）。</description>
+    </item>
     <item>
       <title>如何在 Manus 中制作多人游戏(无需编码)</title>
       <link>https://manus.im/zh-cn/blog/how-make-a-multiplayer-game</link>
@@ -559,13 +566,6 @@
       <guid isPermaLink="false">manus_blog-veo3-video-review</guid>
       <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
       <description>Manus 官方博客文章（其他）。</description>
-    </item>
-    <item>
-      <title># 在 30 分钟内构建您的 AI 邮件支持 Agent</title>
-      <link>https://manus.im/zh-cn/blog/email-agent-tutorial</link>
-      <guid isPermaLink="false">manus_blog-email-agent-tutorial</guid>
-      <pubDate>Mon, 23 Feb 2026 00:00:00 GMT</pubDate>
-      <description>Manus 官方博客文章（资源）。</description>
     </item>
   </channel>
 </rss>
