@@ -571,7 +571,7 @@
           "title": "Gemini API update — December 8, 2026",
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2026-12-08T00:00:00+00:00",
-          "description": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA): Released Gemini Nano Banana 3 (gemini-nano-banana-3) on the paid tier (no Free tier) for image generation and editing with the Interactions API and generateContent. Key additions include: Native alpha transparency: Generate and edit transparent RGBA PNGs. Layer decomposition: Split an image into 3 to 6 full-canvas raster PNG layers in one call. Object segmentation: Extract single or multiple objects onto transparent PNGs, with optional visual markup. Promptable dense visual perception: Generate pixel-aligned maps for dense instance segmentation, metric depth, and 3D surface normals. Direct upsampling: Upscale existing images to 2K, 4K, or 8K while preserving composition. Layered SVG generation: Generate self-contained, editable image/svg+xml files (with <text> and <g> groups) alongside a flattened PNG preview. Hard mask-based editing: Constrain edits to white regions of a binary PNG mask while keeping unmasked pixels unchanged. Up to 8K output and configurable thinking: Generate 1K (default), 2K, 4K, or 8K images with Google Web and Image Search grounding and thinking levels (minimal, default medium, and high). S"
+          "description": "Managed Agents Dashboard in Google AI Studio: Launched the Managed Agents Dashboard (Observe > Agents) to observe, configure, trigger, and debug API-deployed Gemini Managed Agents per Google Cloud project. Inspect multi-turn Interactions (including tool calls and token usage), edit Configuration inline, manage Cron and Webhook Triggers (and run scheduled triggers on demand), browse /workspace files in Files & environment, and verify outbound allowlists and bound credentials in Network & credentials. See the Agents in Google AI Studio guide. Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA): Released Gemini Nano Banana 3 (gemini-nano-banana-3) on the paid tier (no Free tier) for image generation and editing with the Interactions API and generateContent. Key additions include: Native alpha transparency: Generate and edit transparent RGBA PNGs. Layer decomposition: Split an image into 3 to 6 full-canvas raster PNG layers in one call. Object segmentation: Extract single or multiple objects onto transparent PNGs, with optional visual markup. Promptable dense visual perception: Generate pixel-aligned maps for dense instance segmentation, metric depth, and 3D surface no"
         },
         {
           "guid": "gemini_api-41badafee35265e335ec1615",
@@ -3413,6 +3413,41 @@
     "kling_blog": {
       "items": [
         {
+          "guid": "kling_blog-ai-image-prompts",
+          "title": "10 AI Image Prompts You Can Copy and Customize for Real Projects",
+          "link": "https://kling.ai/blog/ai-image-prompts",
+          "published": "2026-12-09T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-extreme-wide-shot",
+          "title": "What Is an Extreme Wide Shot? Film Examples and How to Create One with AI",
+          "link": "https://kling.ai/blog/extreme-wide-shot",
+          "published": "2026-12-09T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-higgsfield-reviews",
+          "title": "Higgsfield Reviews: Is It Worth It?",
+          "link": "https://kling.ai/blog/higgsfield-reviews",
+          "published": "2026-12-09T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-brand-video",
+          "title": "What Is a Brand Video? Types, Examples and How to Make Your Own",
+          "link": "https://kling.ai/blog/brand-video",
+          "published": "2026-12-09T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-static-ads",
+          "title": "Static Ads: What They Are, Examples, and How to Create Them",
+          "link": "https://kling.ai/blog/static-ads",
+          "published": "2026-12-09T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
           "guid": "kling_blog-pixverse-alternative",
           "title": "5 Best PixVerse Alternatives for AI Video Creation",
           "link": "https://kling.ai/blog/pixverse-alternative",
@@ -3444,13 +3479,6 @@
           "guid": "kling_blog-medium-shot",
           "title": "What Is a Medium Shot and How to Create One with AI",
           "link": "https://kling.ai/blog/medium-shot",
-          "published": "2026-12-03T00:00:00+00:00",
-          "description": "Kling AI 官网博客文章与产品发布。"
-        },
-        {
-          "guid": "kling_blog-ai-image-prompts",
-          "title": "10 AI Image Prompts You Can Copy and Customize for Real Projects",
-          "link": "https://kling.ai/blog/ai-image-prompts",
           "published": "2026-12-03T00:00:00+00:00",
           "description": "Kling AI 官网博客文章与产品发布。"
         },
