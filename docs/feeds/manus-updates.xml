@@ -5,8 +5,64 @@
     <link>https://manus.im/zh-cn/updates</link>
     <description>Manus 官方产品公告与功能更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:30:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Choose specialized sources and writing style in Research</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-MdhKK5rcdoe3d2FQ7SpAAR</guid>
+      <pubDate>Thu, 10 Dec 2026 13:30:00 GMT</pubDate>
+      <description>Get the right data for the job in a couple of clicks. Turn on Academic, News, Finance, Companies &amp; people, or Podcasts &amp; video searches, then pick a Professional or Explainer style to match who's reading. Specialized searches use more credits.</description>
+    </item>
+    <item>
+      <title>Reopen Side Chat anytime from any task, or turn it into a full task</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-muQxyAMCCq4yVMpXWrHYpN</guid>
+      <pubDate>Thu, 10 Dec 2026 12:45:00 GMT</pubDate>
+      <description>Ask a side question without cluttering your main task. Side Chat keeps your thread when you come back to it, and if the idea grows, turn it into its own task in one click, with the context carried over.</description>
+    </item>
+    <item>
+      <title>Review AI usage, requests, and available models in website settings</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-T5ELYSDyiQcwjFJdBroSXa</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Websites built with Manus now have an AI tab in Settings. Track daily AI spend and requests, check recent activity, and browse the text, image, and speech models you can add to your site.</description>
+    </item>
+    <item>
+      <title>Find team projects to join, and approve share requests faster</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-7R8zC6zKRRB2btqAxzxUYS</guid>
+      <pubDate>Thu, 10 Dec 2026 11:15:00 GMT</pubDate>
+      <description>Get your team working in the same place, faster. Projects you can join now show up in your sidebar, with recommended connectors ready on your first visit. When someone asks to share a task publicly, they can add a reason, so admins can approve it from the share page with the full picture.</description>
+    </item>
+    <item>
+      <title>Slides now creates PowerPoint files by default</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-BqAMAR52ogU7cBEiQHfLgQ</guid>
+      <pubDate>Thu, 10 Dec 2026 10:30:00 GMT</pubDate>
+      <description>Most decks end up in PowerPoint, so that's where Manus starts now. Every plan, including Lite, creates editable PowerPoint decks by default, and official templates do too.</description>
+    </item>
+    <item>
+      <title>Find any connector in seconds</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-3tACQ8Kc7UZnk2oq227xtH</guid>
+      <pubDate>Thu, 10 Dec 2026 09:45:00 GMT</pubDate>
+      <description>Every connector menu now has a search box at the top, in the prompt box and in Automations. Type a name and jump straight to the app you need, however many you've connected.</description>
+    </item>
+    <item>
+      <title>Preview a visual storyboard before videos finish rendering, plus 3D texture swaps</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-GwRLjfhsUy27oHqkW9bFWF</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Longer videos now start with a visual storyboard, so you can see the shots, pacing, and audio before the final cut. Make changes early and spend less time waiting and re-editing once it's done. You can also swap textures on 3D models without changing their shape.</description>
+    </item>
+    <item>
+      <title>Free Slides for 3 Days</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-kNx27giqDkdTPz9xWDudMX</guid>
+      <pubDate>Wed, 09 Dec 2026 04:01:35 GMT</pubDate>
+      <description>To celebrate ranking #1 on Design Arena, create one free slide deck every day for the next 3 days. Turn your ideas into standout decks on us.</description>
+    </item>
     <item>
       <title>Manus ranked #1 for slides, beating Claude and Gamma</title>
       <link>https://manus.im/zh-cn/updates</link>

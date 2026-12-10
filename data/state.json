@@ -567,6 +567,13 @@
     "gemini_api": {
       "items": [
         {
+          "guid": "gemini_api-721eefdbb29be904dc373a09",
+          "title": "Gemini API update — December 10, 2026",
+          "link": "https://ai.google.dev/gemini-api/docs/changelog",
+          "published": "2026-12-10T00:00:00+00:00",
+          "description": "Gemini Transcribe 1 (gemini-transcribe-1): Released Gemini Transcribe 1 on the Interactions API and generateContent API as a drop-in upgrade from gemini-3.5-transcribe. Supports up to 8 hours of audio and word-level timestamps, 8-speaker diarization (up to 15 minutes), 1,000-term custom vocabulary, up to 93 languages, and Smart transcription with voice editing (source_text). Paid-tier pricing is 37% lower than gemini-3.5-transcribe ($1.25 audio input / $7.50 text output per 1M tokens, ~$0.0032/min). See the Audio transcription guide, Pricing, and rate limits. Gemini Transcribe Live 1 (gemini-transcribe-live-1): Released Gemini Transcribe Live 1 on the Gemini Live API as a drop-in upgrade from gemini-3.5-transcribe-live. Delivers lower turn-taking latency, improved 8 kHz (audio/pcm;rate=8000) and 16 kHz (audio/pcm;rate=16000) telephony and noisy-environment accuracy, 1,000-term custom vocabulary, 88 languages, and Smart transcription with multi-turn voice editing across sessions up to 10 minutes. See the Live transcription guide, Pricing, and rate limits. Gemini Omni 1.1 Flash deprecation: gemini-omni-1.1-flash is deprecated and is no longer available to select in Google AI Studio. "
+        },
+        {
           "guid": "gemini_api-badbc5e42617196dc7f473ee",
           "title": "Gemini API update — December 8, 2026",
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
@@ -655,7 +662,7 @@
           "title": "Gemini API update — November 5, 2026",
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2026-11-05T00:00:00+00:00",
-          "description": "Gemini Omni 1.2 Flash generally available (GA): Released Gemini Omni 1.2 Flash (gemini-omni-1.2-flash), featuring up to 15-second video generation and conversational editing (3 to 10 seconds for first and last frame interpolation, and 3 to 10 seconds per-turn video extension up to 30 seconds total length), improved character and subject consistency across up to 6 reference images, 30% lower video output pricing ($12.00 per 1M tokens), and doubled paid-tier rate limits. See the Gemini Omni Flash guide to get started. Gemini Omni 1.1 Flash automatic routing notice: Effective December 3, 2026, API requests to gemini-omni-1.1-flash will automatically route to gemini-omni-1.2-flash at Gemini Omni 1.2 Flash rates. Expanded Office and OpenDocument file support: The Gemini API now accepts PowerPoint 97-2003 (PPT), OpenDocument Presentation (ODP), and OpenDocument Spreadsheet (ODS) files as input, and adds page-image processing for Word 97-2003 (DOC) files. DOC, PPT, and ODP files are rendered as page images. For ODS files, the model receives the data and formulas from the first sheet. Processing for DOCX, DOTX, ODT, PPTX, XLSX, and XLS files is unchanged. See Office and OpenDocument files "
+          "description": "Gemini Omni 1.2 Flash generally available (GA): Released Gemini Omni 1.2 Flash (gemini-omni-1.2-flash), featuring up to 15-second video generation and conversational editing (3 to 10 seconds for first and last frame interpolation, and 3 to 10 seconds per-turn video extension up to 30 seconds total length), improved character and subject consistency across up to 6 reference images, 30% lower video output pricing ($12.00 per 1M tokens), and doubled paid-tier rate limits. See the Gemini Omni Flash guide to get started. Gemini Omni 1.1 Flash automatic routing notice: Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash at Gemini Omni 1.2 Flash rates. Expanded Office and OpenDocument file support: The Gemini API now accepts PowerPoint 97-2003 (PPT), OpenDocument Presentation (ODP), and OpenDocument Spreadsheet (ODS) files as input, and adds page-image processing for Word 97-2003 (DOC) files. DOC, PPT, and ODP files are rendered as page images. For ODS files, the model receives the data and formulas from the first sheet. Processing for DOCX, DOTX, ODT, PPTX, XLSX, and XLS files is unchanged. See Office and OpenDocument files for how each forma"
         },
         {
           "guid": "gemini_api-4c16ca1b52701ffa2d9dbbf3",
@@ -1118,13 +1125,6 @@
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2025-12-10T00:00:00+00:00",
           "description": "Launched enhancements to our text-to-speech models, Gemini 2.5 Flash TTS preview (optimized for low latency) and Gemini 2.5 Pro TTS preview (optimized for quality), including enhanced expressivity, precision pacing, and seamless dialogue."
-        },
-        {
-          "guid": "gemini_api-f7ff561fc4d9234a6e06b22b",
-          "title": "Gemini API update — December 9, 2025",
-          "link": "https://ai.google.dev/gemini-api/docs/changelog",
-          "published": "2025-12-09T00:00:00+00:00",
-          "description": "The following Gemini Live API models are now shut down: - gemini-2.0-flash-live-001 - gemini-live-2.5-flash-preview"
         }
       ]
     },
@@ -1596,6 +1596,62 @@
     },
     "manus_updates": {
       "items": [
+        {
+          "guid": "manus_updates-MdhKK5rcdoe3d2FQ7SpAAR",
+          "title": "Choose specialized sources and writing style in Research",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-10T13:30:00+00:00",
+          "description": "Get the right data for the job in a couple of clicks. Turn on Academic, News, Finance, Companies & people, or Podcasts & video searches, then pick a Professional or Explainer style to match who's reading. Specialized searches use more credits."
+        },
+        {
+          "guid": "manus_updates-muQxyAMCCq4yVMpXWrHYpN",
+          "title": "Reopen Side Chat anytime from any task, or turn it into a full task",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-10T12:45:00+00:00",
+          "description": "Ask a side question without cluttering your main task. Side Chat keeps your thread when you come back to it, and if the idea grows, turn it into its own task in one click, with the context carried over."
+        },
+        {
+          "guid": "manus_updates-T5ELYSDyiQcwjFJdBroSXa",
+          "title": "Review AI usage, requests, and available models in website settings",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-10T12:00:00+00:00",
+          "description": "Websites built with Manus now have an AI tab in Settings. Track daily AI spend and requests, check recent activity, and browse the text, image, and speech models you can add to your site."
+        },
+        {
+          "guid": "manus_updates-7R8zC6zKRRB2btqAxzxUYS",
+          "title": "Find team projects to join, and approve share requests faster",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-10T11:15:00+00:00",
+          "description": "Get your team working in the same place, faster. Projects you can join now show up in your sidebar, with recommended connectors ready on your first visit. When someone asks to share a task publicly, they can add a reason, so admins can approve it from the share page with the full picture."
+        },
+        {
+          "guid": "manus_updates-BqAMAR52ogU7cBEiQHfLgQ",
+          "title": "Slides now creates PowerPoint files by default",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-10T10:30:00+00:00",
+          "description": "Most decks end up in PowerPoint, so that's where Manus starts now. Every plan, including Lite, creates editable PowerPoint decks by default, and official templates do too."
+        },
+        {
+          "guid": "manus_updates-3tACQ8Kc7UZnk2oq227xtH",
+          "title": "Find any connector in seconds",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-10T09:45:00+00:00",
+          "description": "Every connector menu now has a search box at the top, in the prompt box and in Automations. Type a name and jump straight to the app you need, however many you've connected."
+        },
+        {
+          "guid": "manus_updates-GwRLjfhsUy27oHqkW9bFWF",
+          "title": "Preview a visual storyboard before videos finish rendering, plus 3D texture swaps",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-10T09:00:00+00:00",
+          "description": "Longer videos now start with a visual storyboard, so you can see the shots, pacing, and audio before the final cut. Make changes early and spend less time waiting and re-editing once it's done. You can also swap textures on 3D models without changing their shape."
+        },
+        {
+          "guid": "manus_updates-kNx27giqDkdTPz9xWDudMX",
+          "title": "Free Slides for 3 Days",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-09T04:01:35.769000+00:00",
+          "description": "To celebrate ranking #1 on Design Arena, create one free slide deck every day for the next 3 days. Turn your ideas into standout decks on us."
+        },
         {
           "guid": "manus_updates-MsitRAtuWT9LDvL9gx45V6",
           "title": "Manus ranked #1 for slides, beating Claude and Gamma",
@@ -2909,7 +2965,7 @@
         },
         {
           "guid": "bytedance_seed-1794186749126",
-          "title": "生成更真实，百轮编辑更稳定｜Seedream 5.5 发布",
+          "title": "生成更真实，百轮编辑更稳定｜ Seedream 5.5 发布",
           "link": "https://seed.bytedance.com/zh/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
           "published": "2026-11-08T16:00:00+00:00",
           "description": "非编辑区域像素级保持，真实感与小字渲染显著提升"
