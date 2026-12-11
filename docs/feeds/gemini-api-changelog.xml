@@ -5,8 +5,15 @@
     <link>https://ai.google.dev/gemini-api/docs/changelog</link>
     <description>Gemini API 的模型、工具调用、平台与弃用更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Gemini API update — December 11, 2026</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">gemini_api-0961e3229b53ee97c01b7925</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). See Upcoming Gemini 4 caching and pricing changes for details and how to opt out ahead of time.</description>
+    </item>
     <item>
       <title>Gemini API update — December 10, 2026</title>
       <link>https://ai.google.dev/gemini-api/docs/changelog</link>
@@ -559,13 +566,6 @@
       <guid isPermaLink="false">gemini_api-ac77a5544b74384d7e9e3766</guid>
       <pubDate>Thu, 11 Dec 2025 00:00:00 GMT</pubDate>
       <description>Launched the Interactions API. This API provides a unified interface for interacting with Gemini models and agents. To learn more, see the Interactions API guide. Launched the Gemini Deep Research agent in preview. It can autonomously plan, execute, and synthesize results for multi-step research tasks. See the Deep Research guide for details.</description>
-    </item>
-    <item>
-      <title>Gemini API update — December 10, 2025</title>
-      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
-      <guid isPermaLink="false">gemini_api-71c25dc2d97fc8f673f8b67e</guid>
-      <pubDate>Wed, 10 Dec 2025 00:00:00 GMT</pubDate>
-      <description>Launched enhancements to our text-to-speech models, Gemini 2.5 Flash TTS preview (optimized for low latency) and Gemini 2.5 Pro TTS preview (optimized for quality), including enhanced expressivity, precision pacing, and seamless dialogue.</description>
     </item>
   </channel>
 </rss>

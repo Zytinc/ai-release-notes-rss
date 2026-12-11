@@ -567,6 +567,13 @@
     "gemini_api": {
       "items": [
         {
+          "guid": "gemini_api-0961e3229b53ee97c01b7925",
+          "title": "Gemini API update — December 11, 2026",
+          "link": "https://ai.google.dev/gemini-api/docs/changelog",
+          "published": "2026-12-11T00:00:00+00:00",
+          "description": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). See Upcoming Gemini 4 caching and pricing changes for details and how to opt out ahead of time."
+        },
+        {
           "guid": "gemini_api-721eefdbb29be904dc373a09",
           "title": "Gemini API update — December 10, 2026",
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
@@ -1118,13 +1125,6 @@
           "link": "https://ai.google.dev/gemini-api/docs/changelog",
           "published": "2025-12-11T00:00:00+00:00",
           "description": "Launched the Interactions API. This API provides a unified interface for interacting with Gemini models and agents. To learn more, see the Interactions API guide. Launched the Gemini Deep Research agent in preview. It can autonomously plan, execute, and synthesize results for multi-step research tasks. See the Deep Research guide for details."
-        },
-        {
-          "guid": "gemini_api-71c25dc2d97fc8f673f8b67e",
-          "title": "Gemini API update — December 10, 2025",
-          "link": "https://ai.google.dev/gemini-api/docs/changelog",
-          "published": "2025-12-10T00:00:00+00:00",
-          "description": "Launched enhancements to our text-to-speech models, Gemini 2.5 Flash TTS preview (optimized for low latency) and Gemini 2.5 Pro TTS preview (optimized for quality), including enhanced expressivity, precision pacing, and seamless dialogue."
         }
       ]
     },
@@ -2951,7 +2951,7 @@
       "items": [
         {
           "guid": "bytedance_seed-1796008009002",
-          "title": "从音频创作走向专业生产｜Seed Audio 1.5 正式发布",
+          "title": "从音频创作走向专业生产｜ Seed Audio 1.5 正式发布",
           "link": "https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
           "published": "2026-11-29T16:00:00+00:00",
           "description": "突破全模态参考、音频分轨能力，单次最长生成 6 分钟"
@@ -2979,7 +2979,7 @@
         },
         {
           "guid": "bytedance_seed-1785893583524",
-          "title": "SeedRealtime 音视频全双工大模型发布：走向全模态自然交互",
+          "title": "SeedRealtime 音视频全双工大模型发布 走向全模态自然交互",
           "link": "https://seed.bytedance.com/zh/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
           "published": "2026-08-04T16:00:00+00:00",
           "description": "作为原生音视频全双工大模型，联合理解声音、画面与时序信息，带来边看、边听、边说的自然交互体验"
@@ -3468,6 +3468,27 @@
     },
     "kling_blog": {
       "items": [
+        {
+          "guid": "kling_blog-higgsfield-alternative",
+          "title": "8 Higgsfield Alternatives for AI Video and Image Creation",
+          "link": "https://kling.ai/blog/higgsfield-alternative",
+          "published": "2026-12-11T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-product-page-design",
+          "title": "Product Page Design: Examples, Templates, and Best Practices",
+          "link": "https://kling.ai/blog/product-page-design",
+          "published": "2026-12-11T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-video-hooks",
+          "title": "26 Video Hooks to Grab Attention: Examples, Templates and How to Create Them with AI",
+          "link": "https://kling.ai/blog/video-hooks",
+          "published": "2026-12-11T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
         {
           "guid": "kling_blog-ai-image-prompts",
           "title": "10 AI Image Prompts You Can Copy and Customize for Real Projects",
