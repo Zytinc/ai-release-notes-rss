@@ -1811,6 +1811,13 @@
     "manus_blog": {
       "items": [
         {
+          "guid": "manus_blog-yuvraj-agarwala-digital-twin-company",
+          "title": "他用 Manus 创办了一家公司，并在 16 岁时将其出售",
+          "link": "https://manus.im/zh-cn/blog/yuvraj-agarwala-digital-twin-company",
+          "published": "2026-12-08T00:00:00+00:00",
+          "description": "Manus 官方博客文章（客户故事）。"
+        },
+        {
           "guid": "manus_blog-manus-design-arena-slides",
           "title": "Manus 2.0 位列 DesignArena 幻灯片排行榜第一",
           "link": "https://manus.im/zh-cn/blog/manus-design-arena-slides",
@@ -2360,13 +2367,6 @@
           "guid": "manus_blog-best-text-to-video-ai",
           "title": "2026年12款最佳文本转视频AI工具（排名与测试）",
           "link": "https://manus.im/zh-cn/blog/best-text-to-video-ai",
-          "published": "2026-03-06T00:00:00+00:00",
-          "description": "Manus 官方博客文章（其他）。"
-        },
-        {
-          "guid": "manus_blog-veo3-video-review",
-          "title": "我测试了 Google Veo 3，这是我的诚实评测",
-          "link": "https://manus.im/zh-cn/blog/veo3-video-review",
           "published": "2026-03-06T00:00:00+00:00",
           "description": "Manus 官方博客文章（其他）。"
         }
@@ -3468,6 +3468,27 @@
     },
     "kling_blog": {
       "items": [
+        {
+          "guid": "kling_blog-rack-focus",
+          "title": "What Is Rack Focus? How to Create It with AI",
+          "link": "https://kling.ai/blog/rack-focus",
+          "published": "2026-12-14T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-product-catalog",
+          "title": "What Is a Product Catalog? Examples and How to Make One",
+          "link": "https://kling.ai/blog/product-catalog",
+          "published": "2026-12-14T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-how-to-make-a-storyboard",
+          "title": "How to Make a Storyboard in 7 Steps: From Script to Visual Plan",
+          "link": "https://kling.ai/blog/how-to-make-a-storyboard",
+          "published": "2026-12-14T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
         {
           "guid": "kling_blog-higgsfield-alternative",
           "title": "8 Higgsfield Alternatives for AI Video and Image Creation",
