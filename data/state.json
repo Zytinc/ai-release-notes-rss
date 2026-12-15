@@ -2950,6 +2950,13 @@
     "bytedance_seed": {
       "items": [
         {
+          "guid": "bytedance_seed-1797229780231",
+          "title": "细节更清晰，生成更可控｜Seed3D 3.0 正式发布",
+          "link": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control",
+          "published": "2026-12-13T16:00:00+00:00",
+          "description": "精度可选、视角可控、部件可修，深入真实生产场景"
+        },
+        {
           "guid": "bytedance_seed-1796008009002",
           "title": "从音频创作走向专业生产｜ Seed Audio 1.5 正式发布",
           "link": "https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
@@ -3469,6 +3476,27 @@
     "kling_blog": {
       "items": [
         {
+          "guid": "kling_blog-corporate-video",
+          "title": "Corporate Video: Types, Examples, and How to Produce One",
+          "link": "https://kling.ai/blog/corporate-video",
+          "published": "2026-12-15T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-advertising-design",
+          "title": "Advertising Design: Types, Examples, and How to Create Effective Ads",
+          "link": "https://kling.ai/blog/advertising-design",
+          "published": "2026-12-15T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-storyboard-examples",
+          "title": "10 Storyboard Examples for Film, Animation, Ads, and More",
+          "link": "https://kling.ai/blog/storyboard-examples",
+          "published": "2026-12-15T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
           "guid": "kling_blog-rack-focus",
           "title": "What Is Rack Focus? How to Create It with AI",
           "link": "https://kling.ai/blog/rack-focus",
@@ -3486,6 +3514,13 @@
           "guid": "kling_blog-how-to-make-a-storyboard",
           "title": "How to Make a Storyboard in 7 Steps: From Script to Visual Plan",
           "link": "https://kling.ai/blog/how-to-make-a-storyboard",
+          "published": "2026-12-14T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-kling45preview-is-now-live-subscribers-get-early-access",
+          "title": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access",
+          "link": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
           "published": "2026-12-14T00:00:00+00:00",
           "description": "Kling AI 官网博客文章与产品发布。"
         },
