@@ -1847,10 +1847,10 @@
         },
         {
           "guid": "manus_blog-manus-joins-godot-foundation",
-          "title": "Manus Joins the Godot Foundation as a Platinum Sponsor",
+          "title": "Manus 成为 Godot Foundation 白金赞助商",
           "link": "https://manus.im/zh-cn/blog/manus-joins-godot-foundation",
           "published": "2026-11-16T00:00:00+00:00",
-          "description": "Manus is joining the Godot Foundation as a Platinum Sponsor to help fund Godot, the free, open-source engine for making 2D and 3D games."
+          "description": "Manus 官方博客文章（公司）。"
         },
         {
           "guid": "manus_blog-game-ideas",
@@ -3493,6 +3493,27 @@
           "guid": "kling_blog-runway-reviews",
           "title": "Runway Reviews: Is Runway AI Worth It?",
           "link": "https://kling.ai/blog/runway-reviews",
+          "published": "2026-12-16T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-medium-close-up",
+          "title": "What Is a Medium Close-Up? Film Examples and Framing Tips",
+          "link": "https://kling.ai/blog/medium-close-up",
+          "published": "2026-12-16T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-ai-in-ecommerce",
+          "title": "AI in Ecommerce: 7 Use Cases and How to Get Started",
+          "link": "https://kling.ai/blog/ai-in-ecommerce",
+          "published": "2026-12-16T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-movie-prompts",
+          "title": "50 Movie Prompts to Inspire Your Next Short Film or Screenplay",
+          "link": "https://kling.ai/blog/movie-prompts",
           "published": "2026-12-16T00:00:00+00:00",
           "description": "Kling AI 官网博客文章与产品发布。"
         },
