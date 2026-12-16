@@ -5,8 +5,15 @@
     <link>https://kling.ai/blog</link>
     <description>Kling AI 官网博客文章与产品发布。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Runway Reviews: Is Runway AI Worth It?</title>
+      <link>https://kling.ai/blog/runway-reviews</link>
+      <guid isPermaLink="false">kling_blog-runway-reviews</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Kling AI 官网博客文章与产品发布。</description>
+    </item>
     <item>
       <title>Corporate Video: Types, Examples, and How to Produce One</title>
       <link>https://kling.ai/blog/corporate-video</link>
@@ -249,13 +256,6 @@
       <title>Short Form Video: Examples, Strategy, and How to Make One</title>
       <link>https://kling.ai/blog/short-form-video</link>
       <guid isPermaLink="false">kling_blog-short-form-video</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Kling AI 官网博客文章与产品发布。</description>
-    </item>
-    <item>
-      <title>Runway Reviews 2026: Is Runway AI Worth It?</title>
-      <link>https://kling.ai/blog/runway-reviews</link>
-      <guid isPermaLink="false">kling_blog-runway-reviews</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>Kling AI 官网博客文章与产品发布。</description>
     </item>

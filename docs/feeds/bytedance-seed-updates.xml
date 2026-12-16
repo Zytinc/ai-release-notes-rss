@@ -92,7 +92,7 @@
       <description>几何及纹理材质生成均达 SOTA 表现</description>
     </item>
     <item>
-      <title>Seed 全双工语音大模型发布：懂倾听、抗干扰，走向更自然的交互</title>
+      <title>Seed 全双工语音大模型发布 懂倾听、抗干扰，走向更自然的交互</title>
       <link>https://seed.bytedance.com/zh/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction</link>
       <guid isPermaLink="false">bytedance_seed-1775551487993</guid>
       <pubDate>Wed, 08 Apr 2026 16:00:00 GMT</pubDate>
@@ -148,7 +148,7 @@
       <description>开启视听新体验</description>
     </item>
     <item>
-      <title>GR-RL 发布：突破 VLA 精细操作瓶颈，首次实现真机强化学习穿鞋带</title>
+      <title>GR-RL 发布：突破 VLA 精细操作瓶颈 首次实现真机强化学习穿鞋带</title>
       <link>https://seed.bytedance.com/zh/blog/gr-rl-a-breakthrough-in-dexterous-manipulation-achieving-the-first-real-robot-shoe-lacing-with-reinforcement-learning</link>
       <guid isPermaLink="false">bytedance_seed-1764650289938</guid>
       <pubDate>Mon, 01 Dec 2025 16:00:00 GMT</pubDate>
@@ -183,7 +183,7 @@
       <description>支持原生 512K 上下文，灵活控制推理预算</description>
     </item>
     <item>
-      <title>解锁任意模态模型训练，字节跳动 Seed 开源 VeOmni 框架</title>
+      <title>解锁任意模态模型训练 字节跳动 Seed 开源 VeOmni 框架</title>
       <link>https://seed.bytedance.com/zh/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training</link>
       <guid isPermaLink="false">bytedance_seed-1788420302787</guid>
       <pubDate>Wed, 13 Aug 2025 16:00:00 GMT</pubDate>
@@ -232,7 +232,7 @@
       <description>形式化验证+测算时算力拓展，提升数学思考深度</description>
     </item>
     <item>
-      <title>Seed Research ￨通用机器人模型 GR-3 发布！支持高泛化、长程任务、柔性物体双臂操作</title>
+      <title>Seed Research ￨通用机器人模型 GR-3 发布！ 支持高泛化、长程任务、柔性物体双臂操作</title>
       <link>https://seed.bytedance.com/zh/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation</link>
       <guid isPermaLink="false">bytedance_seed-1788419707282</guid>
       <pubDate>Mon, 21 Jul 2025 16:00:00 GMT</pubDate>
