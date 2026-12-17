@@ -1597,6 +1597,13 @@
     "manus_updates": {
       "items": [
         {
+          "guid": "manus_updates-cvbwdKHpft2rGnUbZYayL7",
+          "title": "Introducing Manus Creative Studio",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-17T13:49:37+00:00",
+          "description": "Share your video idea. Manus researches the topic, writes a script, and builds a storyboard. Fine-tune any shot or let Manus create the full video."
+        },
+        {
           "guid": "manus_updates-MdhKK5rcdoe3d2FQ7SpAAR",
           "title": "Choose specialized sources and writing style in Research",
           "link": "https://manus.im/zh-cn/updates",

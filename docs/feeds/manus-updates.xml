@@ -5,8 +5,15 @@
     <link>https://manus.im/zh-cn/updates</link>
     <description>Manus 官方产品公告与功能更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:49:37 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Introducing Manus Creative Studio</title>
+      <link>https://manus.im/zh-cn/updates</link>
+      <guid isPermaLink="false">manus_updates-cvbwdKHpft2rGnUbZYayL7</guid>
+      <pubDate>Thu, 17 Dec 2026 13:49:37 GMT</pubDate>
+      <description>Share your video idea. Manus researches the topic, writes a script, and builds a storyboard. Fine-tune any shot or let Manus create the full video.</description>
+    </item>
     <item>
       <title>Choose specialized sources and writing style in Research</title>
       <link>https://manus.im/zh-cn/updates</link>
