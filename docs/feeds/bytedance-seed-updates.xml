@@ -141,7 +141,7 @@
       <description>集搜索、代码与 GUI Agent 能力与一体</description>
     </item>
     <item>
-      <title>声画俱全，一镜入戏 | Seedance 1.5 pro 音视频创作模型正式发布</title>
+      <title>声画俱全，一镜入戏 Seedance 1.5 pro 音视频创作模型正式发布</title>
       <link>https://seed.bytedance.com/zh/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro</link>
       <guid isPermaLink="false">bytedance_seed-1765883631909</guid>
       <pubDate>Tue, 16 Dec 2025 10:47:38 GMT</pubDate>
@@ -232,8 +232,8 @@
       <description>形式化验证+测算时算力拓展，提升数学思考深度</description>
     </item>
     <item>
-      <title>Seed Research ￨通用机器人模型 GR-3 发布！ 支持高泛化、长程任务、柔性物体双臂操作</title>
-      <link>https://seed.bytedance.com/zh/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation</link>
+      <title>通用机器人模型 GR-3 发布！ 支持高泛化、长程任务、柔性物体双臂操作</title>
+      <link>https://seed.bytedance.com/zh/blog/gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation</link>
       <guid isPermaLink="false">bytedance_seed-1788419707282</guid>
       <pubDate>Mon, 21 Jul 2025 16:00:00 GMT</pubDate>
       <description>一个可泛化、支持长程以及复杂任务的机器人操作大模型</description>

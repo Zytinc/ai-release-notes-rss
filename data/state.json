@@ -1899,7 +1899,7 @@
           "title": "How we built a data agent with Manus to help every team make better decisions",
           "link": "https://manus.im/zh-cn/blog/how-we-built-a-data-agent",
           "published": "2026-11-06T00:00:00+00:00",
-          "description": "Manus's four-person data team built a data agent that more than 40 people use every week. We sat down with Ben Zhong, whose Slack title is \"Data Guy,\" to hear how it came together, and what other teams can take from it."
+          "description": "Manus 官方博客文章（工程）。"
         },
         {
           "guid": "manus_blog-rebuilding-manus-with-manus",
@@ -1913,7 +1913,7 @@
           "title": "How This Boston Startup Is Giving Demolition Waste a Second Life",
           "link": "https://manus.im/zh-cn/blog/circa-builds-customer-story",
           "published": "2026-10-13T00:00:00+00:00",
-          "description": "Boston demolition startup Circa grew from one truck to nearly $100K in five months, using AI to run lean and keep reusable building materials out of landfills."
+          "description": "Manus 官方博客文章（客户故事）。"
         },
         {
           "guid": "manus_blog-manus-partners-oppo",
@@ -3098,7 +3098,7 @@
         },
         {
           "guid": "bytedance_seed-1765883631909",
-          "title": "声画俱全，一镜入戏 | Seedance 1.5 pro 音视频创作模型正式发布",
+          "title": "声画俱全，一镜入戏 Seedance 1.5 pro 音视频创作模型正式发布",
           "link": "https://seed.bytedance.com/zh/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
           "published": "2025-12-16T10:47:38+00:00",
           "description": "开启视听新体验"
@@ -3189,8 +3189,8 @@
         },
         {
           "guid": "bytedance_seed-1788419707282",
-          "title": "Seed Research ￨通用机器人模型 GR-3 发布！ 支持高泛化、长程任务、柔性物体双臂操作",
-          "link": "https://seed.bytedance.com/zh/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+          "title": "通用机器人模型 GR-3 发布！ 支持高泛化、长程任务、柔性物体双臂操作",
+          "link": "https://seed.bytedance.com/zh/blog/gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
           "published": "2025-07-21T16:00:00+00:00",
           "description": "一个可泛化、支持长程以及复杂任务的机器人操作大模型"
         },
