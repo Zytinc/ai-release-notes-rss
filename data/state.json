@@ -3497,6 +3497,20 @@
     "kling_blog": {
       "items": [
         {
+          "guid": "kling_blog-text-to-image-models",
+          "title": "Text-to-Image Models: How They Work and How to Choose the Right One",
+          "link": "https://kling.ai/blog/text-to-image-models",
+          "published": "2026-12-18T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-best-text-to-speech",
+          "title": "10 Best Text-to-Speech Tools for Voiceovers, Reading, and Video",
+          "link": "https://kling.ai/blog/best-text-to-speech",
+          "published": "2026-12-18T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
           "guid": "kling_blog-runway-reviews",
           "title": "Runway Reviews: Is Runway AI Worth It?",
           "link": "https://kling.ai/blog/runway-reviews",

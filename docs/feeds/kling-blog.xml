@@ -5,8 +5,22 @@
     <link>https://kling.ai/blog</link>
     <description>Kling AI 官网博客文章与产品发布。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Text-to-Image Models: How They Work and How to Choose the Right One</title>
+      <link>https://kling.ai/blog/text-to-image-models</link>
+      <guid isPermaLink="false">kling_blog-text-to-image-models</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Kling AI 官网博客文章与产品发布。</description>
+    </item>
+    <item>
+      <title>10 Best Text-to-Speech Tools for Voiceovers, Reading, and Video</title>
+      <link>https://kling.ai/blog/best-text-to-speech</link>
+      <guid isPermaLink="false">kling_blog-best-text-to-speech</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Kling AI 官网博客文章与产品发布。</description>
+    </item>
     <item>
       <title>Runway Reviews: Is Runway AI Worth It?</title>
       <link>https://kling.ai/blog/runway-reviews</link>
