@@ -5,8 +5,15 @@
     <link>https://www.heygen.com/research</link>
     <description>HeyGen Research 官方研究页中的技术文章与研究发布。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Asset Scout: How HeyGen Finds the Right Shot for Every Scene</title>
+      <link>https://www.heygen.com/research/asset-scout</link>
+      <guid isPermaLink="false">heygen_research-asset-scout</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Asset Scout is the search engine behind HeyGen's products, finding and evaluating footage, images, and audio for every scene. It handles nearly 70,000 requests and 450,000 searches daily, answering 95% of requests in under ten seconds.</description>
+    </item>
     <item>
       <title>HeyGen Decision 1: Fast, Calibrated Judgments for all Your Decisions</title>
       <link>https://www.heygen.com/research/heygen-decision-1</link>

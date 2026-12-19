@@ -4069,6 +4069,13 @@
     "heygen_research": {
       "items": [
         {
+          "guid": "heygen_research-asset-scout",
+          "title": "Asset Scout: How HeyGen Finds the Right Shot for Every Scene",
+          "link": "https://www.heygen.com/research/asset-scout",
+          "published": "2026-12-18T00:00:00+00:00",
+          "description": "Asset Scout is the search engine behind HeyGen's products, finding and evaluating footage, images, and audio for every scene. It handles nearly 70,000 requests and 450,000 searches daily, answering 95% of requests in under ten seconds."
+        },
+        {
           "guid": "heygen_research-heygen-decision-1",
           "title": "HeyGen Decision 1: Fast, Calibrated Judgments for all Your Decisions",
           "link": "https://www.heygen.com/research/heygen-decision-1",
