@@ -1604,6 +1604,20 @@
           "description": "Share your video idea. Manus researches the topic, writes a script, and builds a storyboard. Fine-tune any shot or let Manus create the full video."
         },
         {
+          "guid": "manus_updates-BAFoqEo4VabSwzBgRhEww2",
+          "title": "Browse everything Manus creates in one Creations tab",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-16T07:21:38+00:00",
+          "description": "Every task now has a dedicated Creations tab in the right panel that gathers finished websites, slides, images, videos, and documents with unified cover cards. Filter by type, search by filename, or right-click any item to quote it, ask in Side Chat, or locate it in your conversation."
+        },
+        {
+          "guid": "manus_updates-G3bfjQJAQLD9XLzBz3p3pN",
+          "title": "Preview images and videos in a unified centered viewer",
+          "link": "https://manus.im/zh-cn/updates",
+          "published": "2026-12-16T07:06:38+00:00",
+          "description": "Images and videos across chat, Creations, and All files now open in one centered viewer with a shared thumbnail strip for quick switching. Zoom in, annotate directly on frames, ask a follow-up from the floating prompt bar, or move the preview to the sidebar anytime."
+        },
+        {
           "guid": "manus_updates-MdhKK5rcdoe3d2FQ7SpAAR",
           "title": "Choose specialized sources and writing style in Research",
           "link": "https://manus.im/zh-cn/updates",
