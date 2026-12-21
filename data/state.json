@@ -3511,6 +3511,20 @@
     "kling_blog": {
       "items": [
         {
+          "guid": "kling_blog-extreme-close-up",
+          "title": "Extreme Close-Up: Film Examples, Shooting Tips, and AI Techniques",
+          "link": "https://kling.ai/blog/extreme-close-up",
+          "published": "2026-12-21T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-establishing-shot",
+          "title": "What Is an Establishing Shot? Examples and How to Create One",
+          "link": "https://kling.ai/blog/establishing-shot",
+          "published": "2026-12-21T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
           "guid": "kling_blog-text-to-image-models",
           "title": "Text-to-Image Models: How They Work and How to Choose the Right One",
           "link": "https://kling.ai/blog/text-to-image-models",
