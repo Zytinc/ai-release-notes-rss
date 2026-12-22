@@ -2553,6 +2553,13 @@
     "kimi_research": {
       "items": [
         {
+          "guid": "kimi_research-kimi-k3-2-flash",
+          "title": "Kimi K3.2 Flash",
+          "link": "https://www.kimi.ai/zh-hans/blog/kimi-k3-2-flash",
+          "published": "2026-12-22T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
           "guid": "kimi_research-kimi-k3-1-pro",
           "title": "Kimi K3.1 Pro",
           "link": "https://www.kimi.ai/zh-hans/blog/kimi-k3-1-pro",
@@ -2805,6 +2812,13 @@
     },
     "minimax_research": {
       "items": [
+        {
+          "guid": "minimax_research-eda-chip-design",
+          "title": "迈向芯片设计智能化，MiniMax 与四家 EDA 龙头企业达成战略合作",
+          "link": "https://www.minimax.cn/blog/eda-chip-design",
+          "published": "2026-12-22T00:00:00+00:00",
+          "description": "MiniMax 中文官网研究博客中的技术文章与产品更新。"
+        },
         {
           "guid": "minimax_research-m4-rl-mopd",
           "title": "MiniMax-M4 的 RL 与 MOPD 背后：3T 规模下大道至简的算法配方",
@@ -3510,6 +3524,34 @@
     },
     "kling_blog": {
       "items": [
+        {
+          "guid": "kling_blog-how-to-make-a-movie",
+          "title": "How to Make a Movie: From Idea to Final Cut",
+          "link": "https://kling.ai/blog/how-to-make-a-movie",
+          "published": "2026-12-22T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-best-ai-video-enhancer",
+          "title": "Best AI Video Enhancer: 5 Tools to Improve Video Quality",
+          "link": "https://kling.ai/blog/best-ai-video-enhancer",
+          "published": "2026-12-22T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-shallow-focus",
+          "title": "What Is Shallow Focus in Film? 3 Shots Explained",
+          "link": "https://kling.ai/blog/shallow-focus",
+          "published": "2026-12-22T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-pre-production",
+          "title": "What Is Pre-Production? Process, Purpose, and Checklist",
+          "link": "https://kling.ai/blog/pre-production",
+          "published": "2026-12-22T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
         {
           "guid": "kling_blog-extreme-close-up",
           "title": "Extreme Close-Up: Film Examples, Shooting Tips, and AI Techniques",

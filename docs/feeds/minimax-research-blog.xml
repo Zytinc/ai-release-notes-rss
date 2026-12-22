@@ -5,8 +5,15 @@
     <link>https://www.minimax.cn/blog</link>
     <description>MiniMax 中文官网研究博客中的技术文章与产品更新。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>迈向芯片设计智能化，MiniMax 与四家 EDA 龙头企业达成战略合作</title>
+      <link>https://www.minimax.cn/blog/eda-chip-design</link>
+      <guid isPermaLink="false">minimax_research-eda-chip-design</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MiniMax 中文官网研究博客中的技术文章与产品更新。</description>
+    </item>
     <item>
       <title>MiniMax-M4 的 RL 与 MOPD 背后：3T 规模下大道至简的算法配方</title>
       <link>https://www.minimax.cn/blog/m4-rl-mopd</link>
