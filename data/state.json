@@ -3525,6 +3525,13 @@
     "kling_blog": {
       "items": [
         {
+          "guid": "kling_blog-short-film-ideas",
+          "title": "50 Short Film Ideas to Inspire Your Next Story",
+          "link": "https://kling.ai/blog/short-film-ideas",
+          "published": "2026-12-23T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
           "guid": "kling_blog-how-to-make-a-movie",
           "title": "How to Make a Movie: From Idea to Final Cut",
           "link": "https://kling.ai/blog/how-to-make-a-movie",
