@@ -3525,6 +3525,20 @@
     "kling_blog": {
       "items": [
         {
+          "guid": "kling_blog-two-shot",
+          "title": "What Is a Two-Shot in Film? Examples and Framing Tips",
+          "link": "https://kling.ai/blog/two-shot",
+          "published": "2026-12-24T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-blocking-in-film",
+          "title": "What Is Blocking in Film? 5 Techniques and 3 Examples",
+          "link": "https://kling.ai/blog/blocking-in-film",
+          "published": "2026-12-24T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
           "guid": "kling_blog-short-film-ideas",
           "title": "50 Short Film Ideas to Inspire Your Next Story",
           "link": "https://kling.ai/blog/short-film-ideas",
