@@ -5,8 +5,15 @@
     <link>https://kling.ai/blog</link>
     <description>Kling AI 官网博客文章与产品发布。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Kling 4.5 Preview: A New Era of AI Anime Video Generation</title>
+      <link>https://kling.ai/blog/kling-4-5-preview-ai-anime-video-generation</link>
+      <guid isPermaLink="false">kling_blog-kling-4-5-preview-ai-anime-video-generation</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Kling AI 官网博客文章与产品发布。</description>
+    </item>
     <item>
       <title>30+ AI Art Styles: Visual Examples and Prompt Ideas</title>
       <link>https://kling.ai/blog/ai-art-styles</link>

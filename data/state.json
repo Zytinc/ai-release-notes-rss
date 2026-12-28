@@ -3525,6 +3525,13 @@
     "kling_blog": {
       "items": [
         {
+          "guid": "kling_blog-kling-4-5-preview-ai-anime-video-generation",
+          "title": "Kling 4.5 Preview: A New Era of AI Anime Video Generation",
+          "link": "https://kling.ai/blog/kling-4-5-preview-ai-anime-video-generation",
+          "published": "2026-12-28T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
           "guid": "kling_blog-ai-art-styles",
           "title": "30+ AI Art Styles: Visual Examples and Prompt Ideas",
           "link": "https://kling.ai/blog/ai-art-styles",
