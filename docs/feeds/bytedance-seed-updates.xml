@@ -5,8 +5,15 @@
     <link>https://seed.bytedance.com/zh/</link>
     <description>字节跳动 Seed 官网公开的技术博客与官方动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>SeedWorld 世界模型发布</title>
+      <link>https://seed.bytedance.com/zh/blog/world-model-seedworld-launch</link>
+      <guid isPermaLink="false">bytedance_seed-1798457024211</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>领先的世界模拟能力，可精准控制空间、运动与事件</description>
+    </item>
     <item>
       <title>细节更清晰，生成更可控｜Seed3D 3.0 正式发布</title>
       <link>https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control</link>

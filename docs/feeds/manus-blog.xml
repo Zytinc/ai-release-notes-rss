@@ -5,8 +5,15 @@
     <link>https://manus.im/zh-cn/blog</link>
     <description>Manus 官方博客文章，包括产品发布、客户案例与其他文章。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <generator>ai-release-notes-rss</generator>
+    <item>
+      <title>Manus 如何跨任务评估模型</title>
+      <link>https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks</link>
+      <guid isPermaLink="false">manus_blog-how-manus-evaluates-models-across-tasks</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Manus 官方博客文章（工程）。</description>
+    </item>
     <item>
       <title>他用 Manus 创办了一家公司，并在 16 岁时将其出售</title>
       <link>https://manus.im/zh-cn/blog/yuvraj-agarwala-digital-twin-company</link>
@@ -557,13 +564,6 @@
       <title>我们测试了 8 个工具，找出 2026 年最佳免费 AI 作品集制作工具</title>
       <link>https://manus.im/zh-cn/blog/best-ai-portfolio-makers</link>
       <guid isPermaLink="false">manus_blog-best-ai-portfolio-makers</guid>
-      <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
-      <description>Manus 官方博客文章（其他）。</description>
-    </item>
-    <item>
-      <title>2026年12款最佳文本转视频AI工具（排名与测试）</title>
-      <link>https://manus.im/zh-cn/blog/best-text-to-video-ai</link>
-      <guid isPermaLink="false">manus_blog-best-text-to-video-ai</guid>
       <pubDate>Fri, 06 Mar 2026 00:00:00 GMT</pubDate>
       <description>Manus 官方博客文章（其他）。</description>
     </item>

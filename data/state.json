@@ -1832,6 +1832,13 @@
     "manus_blog": {
       "items": [
         {
+          "guid": "manus_blog-how-manus-evaluates-models-across-tasks",
+          "title": "Manus 如何跨任务评估模型",
+          "link": "https://manus.im/zh-cn/blog/how-manus-evaluates-models-across-tasks",
+          "published": "2026-12-28T00:00:00+00:00",
+          "description": "Manus 官方博客文章（工程）。"
+        },
+        {
           "guid": "manus_blog-yuvraj-agarwala-digital-twin-company",
           "title": "他用 Manus 创办了一家公司，并在 16 岁时将其出售",
           "link": "https://manus.im/zh-cn/blog/yuvraj-agarwala-digital-twin-company",
@@ -2381,13 +2388,6 @@
           "guid": "manus_blog-best-ai-portfolio-makers",
           "title": "我们测试了 8 个工具，找出 2026 年最佳免费 AI 作品集制作工具",
           "link": "https://manus.im/zh-cn/blog/best-ai-portfolio-makers",
-          "published": "2026-03-06T00:00:00+00:00",
-          "description": "Manus 官方博客文章（其他）。"
-        },
-        {
-          "guid": "manus_blog-best-text-to-video-ai",
-          "title": "2026年12款最佳文本转视频AI工具（排名与测试）",
-          "link": "https://manus.im/zh-cn/blog/best-text-to-video-ai",
           "published": "2026-03-06T00:00:00+00:00",
           "description": "Manus 官方博客文章（其他）。"
         }
@@ -2999,6 +2999,13 @@
     "bytedance_seed": {
       "items": [
         {
+          "guid": "bytedance_seed-1798457024211",
+          "title": "SeedWorld 世界模型发布",
+          "link": "https://seed.bytedance.com/zh/blog/world-model-seedworld-launch",
+          "published": "2026-12-28T16:00:00+00:00",
+          "description": "领先的世界模拟能力，可精准控制空间、运动与事件"
+        },
+        {
           "guid": "bytedance_seed-1797229780231",
           "title": "细节更清晰，生成更可控｜Seed3D 3.0 正式发布",
           "link": "https://seed.bytedance.com/zh/blog/introducing-seed3d-3-0-finer-detail-more-control",
@@ -3524,6 +3531,27 @@
     },
     "kling_blog": {
       "items": [
+        {
+          "guid": "kling_blog-over-the-shoulder-shot",
+          "title": "Over-the-Shoulder Shot: Film Examples and How to Create One",
+          "link": "https://kling.ai/blog/over-the-shoulder-shot",
+          "published": "2026-12-29T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-point-of-view-shot",
+          "title": "What Is a Point of View Shot? Film Examples and How to Create One",
+          "link": "https://kling.ai/blog/point-of-view-shot",
+          "published": "2026-12-29T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-how-to-create-a-social-media-marketing-plan",
+          "title": "How to Create a Social Media Marketing Plan in 7 Steps (With a Template)",
+          "link": "https://kling.ai/blog/how-to-create-a-social-media-marketing-plan",
+          "published": "2026-12-29T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
         {
           "guid": "kling_blog-kling-4-5-preview-ai-anime-video-generation",
           "title": "Kling 4.5 Preview: A New Era of AI Anime Video Generation",
