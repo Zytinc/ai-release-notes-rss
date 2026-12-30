@@ -85,6 +85,13 @@
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
     <item>
+      <title>Kimi-K2-Instruct-0905</title>
+      <link>https://www.kimi.ai/zh-hans/blog/kimi-k2-instruct-0905</link>
+      <guid isPermaLink="false">kimi_research-kimi-k2-instruct-0905</guid>
+      <pubDate>Fri, 05 Sep 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
       <title>Kimi K2</title>
       <link>https://www.kimi.ai/zh-hans/blog/kimi-k2</link>
       <guid isPermaLink="false">kimi_research-kimi-k2</guid>
@@ -99,9 +106,23 @@
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
     <item>
+      <title>Kimi-Researcher</title>
+      <link>https://www.kimi.ai/zh-hans/blog/kimi-researcher</link>
+      <guid isPermaLink="false">kimi_research-kimi-researcher</guid>
+      <pubDate>Fri, 20 Jun 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
       <title>Kimi-Dev</title>
       <link>https://www.kimi.ai/zh-hans/blog/Kimi-Dev</link>
       <guid isPermaLink="false">kimi_research-Kimi-Dev</guid>
+      <pubDate>Tue, 17 Jun 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
+      <title>Kimi-Dev</title>
+      <link>https://www.kimi.ai/zh-hans/blog/kimi-dev</link>
+      <guid isPermaLink="false">kimi_research-kimi-dev</guid>
       <pubDate>Tue, 17 Jun 2025 00:00:00 GMT</pubDate>
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
@@ -113,9 +134,23 @@
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
     <item>
+      <title>Kimi-Audio</title>
+      <link>https://www.kimi.ai/zh-hans/blog/kimi-audio</link>
+      <guid isPermaLink="false">kimi_research-kimi-audio</guid>
+      <pubDate>Sat, 26 Apr 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
       <title>Kimina-Prover Preview</title>
       <link>https://www.kimi.ai/zh-hans/blog/Kimina-Prover-Preview</link>
       <guid isPermaLink="false">kimi_research-Kimina-Prover-Preview</guid>
+      <pubDate>Tue, 15 Apr 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
+      <title>Kimina-Prover Preview</title>
+      <link>https://www.kimi.ai/zh-hans/blog/kimina-prover-preview</link>
+      <guid isPermaLink="false">kimi_research-kimina-prover-preview</guid>
       <pubDate>Tue, 15 Apr 2025 00:00:00 GMT</pubDate>
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
@@ -127,9 +162,23 @@
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
     <item>
+      <title>Kimi-VL</title>
+      <link>https://www.kimi.ai/zh-hans/blog/kimi-vl</link>
+      <guid isPermaLink="false">kimi_research-kimi-vl</guid>
+      <pubDate>Thu, 10 Apr 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
       <title>Muon is Scalable for LLM Training</title>
       <link>https://www.kimi.ai/zh-hans/blog/Moonlight</link>
       <guid isPermaLink="false">kimi_research-Moonlight</guid>
+      <pubDate>Sun, 23 Feb 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
+      <title>Muon is Scalable for LLM Training</title>
+      <link>https://www.kimi.ai/zh-hans/blog/moonlight</link>
+      <guid isPermaLink="false">kimi_research-moonlight</guid>
       <pubDate>Sun, 23 Feb 2025 00:00:00 GMT</pubDate>
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
@@ -141,6 +190,13 @@
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
     <item>
+      <title>MoBA: Mixture of Block Attention for Long-Context LLMs</title>
+      <link>https://www.kimi.ai/zh-hans/blog/moba</link>
+      <guid isPermaLink="false">kimi_research-moba</guid>
+      <pubDate>Tue, 18 Feb 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
       <title>Kimi K1.5: Scaling Reinforcement Learning with LLMs</title>
       <link>https://www.kimi.ai/zh-hans/blog/Kimi-k1.5</link>
       <guid isPermaLink="false">kimi_research-Kimi-k1.5</guid>
@@ -148,9 +204,23 @@
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>
     <item>
+      <title>Kimi K1.5: Scaling Reinforcement Learning with LLMs</title>
+      <link>https://www.kimi.ai/zh-hans/blog/kimi-k1-5</link>
+      <guid isPermaLink="false">kimi_research-kimi-k1-5</guid>
+      <pubDate>Mon, 20 Jan 2025 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
       <title>Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</title>
       <link>https://www.kimi.ai/zh-hans/blog/Mooncake</link>
       <guid isPermaLink="false">kimi_research-Mooncake</guid>
+      <pubDate>Wed, 26 Jun 2024 00:00:00 GMT</pubDate>
+      <description>Kimi 官方研究与技术博客文章。</description>
+    </item>
+    <item>
+      <title>Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</title>
+      <link>https://www.kimi.ai/zh-hans/blog/mooncake</link>
+      <guid isPermaLink="false">kimi_research-mooncake</guid>
       <pubDate>Wed, 26 Jun 2024 00:00:00 GMT</pubDate>
       <description>Kimi 官方研究与技术博客文章。</description>
     </item>

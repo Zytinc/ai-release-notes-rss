@@ -2630,6 +2630,13 @@
           "description": "Kimi 官方研究与技术博客文章。"
         },
         {
+          "guid": "kimi_research-kimi-k2-instruct-0905",
+          "title": "Kimi-K2-Instruct-0905",
+          "link": "https://www.kimi.ai/zh-hans/blog/kimi-k2-instruct-0905",
+          "published": "2025-09-05T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
           "guid": "kimi_research-kimi-k2",
           "title": "Kimi K2",
           "link": "https://www.kimi.ai/zh-hans/blog/kimi-k2",
@@ -2644,9 +2651,23 @@
           "description": "Kimi 官方研究与技术博客文章。"
         },
         {
+          "guid": "kimi_research-kimi-researcher",
+          "title": "Kimi-Researcher",
+          "link": "https://www.kimi.ai/zh-hans/blog/kimi-researcher",
+          "published": "2025-06-20T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
           "guid": "kimi_research-Kimi-Dev",
           "title": "Kimi-Dev",
           "link": "https://www.kimi.ai/zh-hans/blog/Kimi-Dev",
+          "published": "2025-06-17T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
+          "guid": "kimi_research-kimi-dev",
+          "title": "Kimi-Dev",
+          "link": "https://www.kimi.ai/zh-hans/blog/kimi-dev",
           "published": "2025-06-17T00:00:00+00:00",
           "description": "Kimi 官方研究与技术博客文章。"
         },
@@ -2658,9 +2679,23 @@
           "description": "Kimi 官方研究与技术博客文章。"
         },
         {
+          "guid": "kimi_research-kimi-audio",
+          "title": "Kimi-Audio",
+          "link": "https://www.kimi.ai/zh-hans/blog/kimi-audio",
+          "published": "2025-04-26T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
           "guid": "kimi_research-Kimina-Prover-Preview",
           "title": "Kimina-Prover Preview",
           "link": "https://www.kimi.ai/zh-hans/blog/Kimina-Prover-Preview",
+          "published": "2025-04-15T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
+          "guid": "kimi_research-kimina-prover-preview",
+          "title": "Kimina-Prover Preview",
+          "link": "https://www.kimi.ai/zh-hans/blog/kimina-prover-preview",
           "published": "2025-04-15T00:00:00+00:00",
           "description": "Kimi 官方研究与技术博客文章。"
         },
@@ -2672,9 +2707,23 @@
           "description": "Kimi 官方研究与技术博客文章。"
         },
         {
+          "guid": "kimi_research-kimi-vl",
+          "title": "Kimi-VL",
+          "link": "https://www.kimi.ai/zh-hans/blog/kimi-vl",
+          "published": "2025-04-10T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
           "guid": "kimi_research-Moonlight",
           "title": "Muon is Scalable for LLM Training",
           "link": "https://www.kimi.ai/zh-hans/blog/Moonlight",
+          "published": "2025-02-23T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
+          "guid": "kimi_research-moonlight",
+          "title": "Muon is Scalable for LLM Training",
+          "link": "https://www.kimi.ai/zh-hans/blog/moonlight",
           "published": "2025-02-23T00:00:00+00:00",
           "description": "Kimi 官方研究与技术博客文章。"
         },
@@ -2686,6 +2735,13 @@
           "description": "Kimi 官方研究与技术博客文章。"
         },
         {
+          "guid": "kimi_research-moba",
+          "title": "MoBA: Mixture of Block Attention for Long-Context LLMs",
+          "link": "https://www.kimi.ai/zh-hans/blog/moba",
+          "published": "2025-02-18T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
           "guid": "kimi_research-Kimi-k1.5",
           "title": "Kimi K1.5: Scaling Reinforcement Learning with LLMs",
           "link": "https://www.kimi.ai/zh-hans/blog/Kimi-k1.5",
@@ -2693,9 +2749,23 @@
           "description": "Kimi 官方研究与技术博客文章。"
         },
         {
+          "guid": "kimi_research-kimi-k1-5",
+          "title": "Kimi K1.5: Scaling Reinforcement Learning with LLMs",
+          "link": "https://www.kimi.ai/zh-hans/blog/kimi-k1-5",
+          "published": "2025-01-20T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
           "guid": "kimi_research-Mooncake",
           "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
           "link": "https://www.kimi.ai/zh-hans/blog/Mooncake",
+          "published": "2024-06-26T00:00:00+00:00",
+          "description": "Kimi 官方研究与技术博客文章。"
+        },
+        {
+          "guid": "kimi_research-mooncake",
+          "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
+          "link": "https://www.kimi.ai/zh-hans/blog/mooncake",
           "published": "2024-06-26T00:00:00+00:00",
           "description": "Kimi 官方研究与技术博客文章。"
         }
