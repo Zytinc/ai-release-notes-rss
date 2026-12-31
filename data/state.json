@@ -3602,6 +3602,20 @@
     "kling_blog": {
       "items": [
         {
+          "guid": "kling_blog-medium-long-shot",
+          "title": "What Is a Medium Long Shot? Film Examples and Framing Tips",
+          "link": "https://kling.ai/blog/medium-long-shot",
+          "published": "2026-12-31T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
+          "guid": "kling_blog-travel-advertisement",
+          "title": "8 Creative Travel Advertisement Examples and How to Create Ads With AI",
+          "link": "https://kling.ai/blog/travel-advertisement",
+          "published": "2026-12-31T00:00:00+00:00",
+          "description": "Kling AI 官网博客文章与产品发布。"
+        },
+        {
           "guid": "kling_blog-over-the-shoulder-shot",
           "title": "Over-the-Shoulder Shot: Film Examples and How to Create One",
           "link": "https://kling.ai/blog/over-the-shoulder-shot",
